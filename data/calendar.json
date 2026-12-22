@@ -3,25 +3,3580 @@
   "configured": true,
   "source": "Live Tennis API",
   "timezone": "America/Monterrey",
-  "updatedAt": "2026-12-21T21:10:09.514Z",
+  "updatedAt": "2026-12-22T19:28:12.771Z",
   "complete": true,
   "errors": [],
   "automaticAnalysis": true,
   "analysisMode": "Con FREE: preselección cuantitativa. Con PRO: puede usar mercado match-winner para habilitar APOSTAR.",
   "days": {
-    "2026-12-21": {
-      "matches": [],
-      "complete": true,
-      "errors": [],
-      "updatedAt": "2026-12-21T21:10:09.514Z",
-      "analysisUpdatedAt": "2026-12-21T21:10:09.515Z"
-    },
     "2026-12-22": {
+      "matches": [
+        {
+          "id": "free:58097",
+          "sourceId": 58097,
+          "tour": "ITF",
+          "draw": null,
+          "tournamentId": null,
+          "tournament": "W35 Pune",
+          "tier": null,
+          "location": "Sede no publicada",
+          "hostCountry": null,
+          "surface": "hard",
+          "round": null,
+          "startAt": "2026-12-22T06:10:00.000Z",
+          "rawStart": "2026-12-22T06:10:00Z",
+          "timeVerified": true,
+          "localDay": "2026-12-22",
+          "scheduleNote": "Hora anunciada, sujeta a cambios",
+          "status": "unknown",
+          "score": null,
+          "players": [
+            {
+              "id": 11705,
+              "name": "S. Patil",
+              "country": null,
+              "ranking": null
+            },
+            {
+              "id": 848,
+              "name": "D. Jakupovic",
+              "country": null,
+              "ranking": null
+            }
+          ],
+          "odds": [
+            null,
+            null
+          ],
+          "oddsSource": null,
+          "sourceUrl": "https://livetennisapi.com/",
+          "sourceLabel": "Live Tennis API FREE",
+          "fetchedAt": "2026-12-22T19:28:12.349Z",
+          "autoAnalysis": {
+            "version": "2.1",
+            "generatedAt": "2026-12-22T19:28:15.704Z",
+            "verdict": "NO_BET",
+            "pickIndex": null,
+            "pickName": null,
+            "probability": null,
+            "confidence": null,
+            "marketProbability": null,
+            "odds": null,
+            "edge": null,
+            "reasons": [
+              "Fuera del cupo diario de análisis profundo."
+            ],
+            "warnings": [],
+            "evidence": {}
+          }
+        },
+        {
+          "id": "free:58096",
+          "sourceId": 58096,
+          "tour": "ITF",
+          "draw": null,
+          "tournamentId": null,
+          "tournament": "W35 Pune",
+          "tier": null,
+          "location": "Sede no publicada",
+          "hostCountry": null,
+          "surface": "hard",
+          "round": null,
+          "startAt": "2026-12-22T06:30:00.000Z",
+          "rawStart": "2026-12-22T06:30:00Z",
+          "timeVerified": true,
+          "localDay": "2026-12-22",
+          "scheduleNote": "Hora anunciada, sujeta a cambios",
+          "status": "unknown",
+          "score": null,
+          "players": [
+            {
+              "id": 2719,
+              "name": "Y. Matsumoto",
+              "country": null,
+              "ranking": null
+            },
+            {
+              "id": 13139,
+              "name": "A. Jadhav",
+              "country": null,
+              "ranking": null
+            }
+          ],
+          "odds": [
+            null,
+            null
+          ],
+          "oddsSource": null,
+          "sourceUrl": "https://livetennisapi.com/",
+          "sourceLabel": "Live Tennis API FREE",
+          "fetchedAt": "2026-12-22T19:28:12.349Z",
+          "autoAnalysis": {
+            "version": "2.1",
+            "generatedAt": "2026-12-22T19:28:15.704Z",
+            "verdict": "NO_BET",
+            "pickIndex": null,
+            "pickName": null,
+            "probability": null,
+            "confidence": null,
+            "marketProbability": null,
+            "odds": null,
+            "edge": null,
+            "reasons": [
+              "Fuera del cupo diario de análisis profundo."
+            ],
+            "warnings": [],
+            "evidence": {}
+          }
+        },
+        {
+          "id": "free:234581",
+          "sourceId": 234581,
+          "tour": "ITF",
+          "draw": "doubles",
+          "tournamentId": "5503",
+          "tournament": "M15 Antalya (Turkiye)",
+          "tier": "ITF M15",
+          "location": "Sede no publicada",
+          "hostCountry": null,
+          "surface": "clay",
+          "round": "R16",
+          "startAt": "2026-12-22T07:00:00.000Z",
+          "rawStart": "2026-12-22T07:00:00Z",
+          "timeVerified": true,
+          "localDay": "2026-12-22",
+          "scheduleNote": "Hora programada, sujeta a cambios",
+          "status": "scheduled",
+          "score": null,
+          "players": [
+            {
+              "id": 49755,
+              "name": "Ali Yazdani / Vuk Radjenovic",
+              "country": null,
+              "ranking": null
+            },
+            {
+              "id": 49756,
+              "name": "Adrian Constantin / Alejandro Berge",
+              "country": null,
+              "ranking": null
+            }
+          ],
+          "odds": [
+            null,
+            null
+          ],
+          "oddsSource": null,
+          "sourceUrl": "https://livetennisapi.com/",
+          "sourceLabel": "Live Tennis API FREE",
+          "fetchedAt": "2026-12-22T19:28:12.075Z",
+          "autoAnalysis": {
+            "version": "2.1",
+            "generatedAt": "2026-12-22T19:28:14.495Z",
+            "verdict": "NO_BET",
+            "pickIndex": null,
+            "pickName": null,
+            "probability": null,
+            "confidence": null,
+            "marketProbability": null,
+            "odds": null,
+            "edge": null,
+            "reasons": [
+              "Dobles: fuera del modelo automático individual."
+            ],
+            "warnings": [],
+            "evidence": {}
+          }
+        },
+        {
+          "id": "free:234569",
+          "sourceId": 234569,
+          "tour": "ITF",
+          "draw": "doubles",
+          "tournamentId": "5504",
+          "tournament": "W15 Antalya (Turkiye)",
+          "tier": "ITF W15",
+          "location": "Sede no publicada",
+          "hostCountry": null,
+          "surface": "clay",
+          "round": "R16",
+          "startAt": "2026-12-22T07:00:00.000Z",
+          "rawStart": "2026-12-22T07:00:00Z",
+          "timeVerified": true,
+          "localDay": "2026-12-22",
+          "scheduleNote": "Hora programada, sujeta a cambios",
+          "status": "scheduled",
+          "score": null,
+          "players": [
+            {
+              "id": 49735,
+              "name": "Andreea Prisacariu / Beatris Spasova",
+              "country": null,
+              "ranking": null
+            },
+            {
+              "id": 49736,
+              "name": "Anastasia Necula / Nina Kuptsova",
+              "country": null,
+              "ranking": null
+            }
+          ],
+          "odds": [
+            null,
+            null
+          ],
+          "oddsSource": null,
+          "sourceUrl": "https://livetennisapi.com/",
+          "sourceLabel": "Live Tennis API FREE",
+          "fetchedAt": "2026-12-22T19:28:12.075Z",
+          "autoAnalysis": {
+            "version": "2.1",
+            "generatedAt": "2026-12-22T19:28:14.495Z",
+            "verdict": "NO_BET",
+            "pickIndex": null,
+            "pickName": null,
+            "probability": null,
+            "confidence": null,
+            "marketProbability": null,
+            "odds": null,
+            "edge": null,
+            "reasons": [
+              "Dobles: fuera del modelo automático individual."
+            ],
+            "warnings": [],
+            "evidence": {}
+          }
+        },
+        {
+          "id": "free:58098",
+          "sourceId": 58098,
+          "tour": "ITF",
+          "draw": null,
+          "tournamentId": null,
+          "tournament": "W35 Pune",
+          "tier": null,
+          "location": "Sede no publicada",
+          "hostCountry": null,
+          "surface": "hard",
+          "round": null,
+          "startAt": "2026-12-22T07:25:00.000Z",
+          "rawStart": "2026-12-22T07:25:00Z",
+          "timeVerified": true,
+          "localDay": "2026-12-22",
+          "scheduleNote": "Hora anunciada, sujeta a cambios",
+          "status": "unknown",
+          "score": null,
+          "players": [
+            {
+              "id": 284,
+              "name": "E. Seidel",
+              "country": null,
+              "ranking": null
+            },
+            {
+              "id": 9098,
+              "name": "P. Kuharenko",
+              "country": null,
+              "ranking": null
+            }
+          ],
+          "odds": [
+            null,
+            null
+          ],
+          "oddsSource": null,
+          "sourceUrl": "https://livetennisapi.com/",
+          "sourceLabel": "Live Tennis API FREE",
+          "fetchedAt": "2026-12-22T19:28:12.349Z",
+          "autoAnalysis": {
+            "version": "2.1",
+            "generatedAt": "2026-12-22T19:28:15.704Z",
+            "verdict": "NO_BET",
+            "pickIndex": null,
+            "pickName": null,
+            "probability": null,
+            "confidence": null,
+            "marketProbability": null,
+            "odds": null,
+            "edge": null,
+            "reasons": [
+              "Fuera del cupo diario de análisis profundo."
+            ],
+            "warnings": [],
+            "evidence": {}
+          }
+        },
+        {
+          "id": "free:58062",
+          "sourceId": 58062,
+          "tour": "ITF",
+          "draw": null,
+          "tournamentId": null,
+          "tournament": "W15 Antalya 13",
+          "tier": null,
+          "location": "Sede no publicada",
+          "hostCountry": null,
+          "surface": "clay",
+          "round": "R32",
+          "startAt": "2026-12-22T08:00:00.000Z",
+          "rawStart": "2026-12-22T08:00:00Z",
+          "timeVerified": true,
+          "localDay": "2026-12-22",
+          "scheduleNote": "Hora anunciada, sujeta a cambios",
+          "status": "unknown",
+          "score": null,
+          "players": [
+            {
+              "id": 9102,
+              "name": "B. Spasova",
+              "country": null,
+              "ranking": null
+            },
+            {
+              "id": 2531,
+              "name": "N. Kovacic",
+              "country": null,
+              "ranking": null
+            }
+          ],
+          "odds": [
+            null,
+            null
+          ],
+          "oddsSource": null,
+          "sourceUrl": "https://livetennisapi.com/",
+          "sourceLabel": "Live Tennis API FREE",
+          "fetchedAt": "2026-12-22T19:28:12.348Z",
+          "autoAnalysis": {
+            "version": "2.1",
+            "generatedAt": "2026-12-22T19:28:15.704Z",
+            "verdict": "NO_BET",
+            "pickIndex": null,
+            "pickName": null,
+            "probability": null,
+            "confidence": null,
+            "marketProbability": null,
+            "odds": null,
+            "edge": null,
+            "reasons": [
+              "Fuera del cupo diario de análisis profundo."
+            ],
+            "warnings": [],
+            "evidence": {}
+          }
+        },
+        {
+          "id": "free:58063",
+          "sourceId": 58063,
+          "tour": "ITF",
+          "draw": null,
+          "tournamentId": null,
+          "tournament": "W15 Antalya 13",
+          "tier": null,
+          "location": "Sede no publicada",
+          "hostCountry": null,
+          "surface": "clay",
+          "round": "R32",
+          "startAt": "2026-12-22T08:00:00.000Z",
+          "rawStart": "2026-12-22T08:00:00Z",
+          "timeVerified": true,
+          "localDay": "2026-12-22",
+          "scheduleNote": "Hora anunciada, sujeta a cambios",
+          "status": "unknown",
+          "score": null,
+          "players": [
+            {
+              "id": 5822,
+              "name": "K. Vaja",
+              "country": null,
+              "ranking": null
+            },
+            {
+              "id": 2802,
+              "name": "U. Lekomtseva",
+              "country": null,
+              "ranking": null
+            }
+          ],
+          "odds": [
+            null,
+            null
+          ],
+          "oddsSource": null,
+          "sourceUrl": "https://livetennisapi.com/",
+          "sourceLabel": "Live Tennis API FREE",
+          "fetchedAt": "2026-12-22T19:28:12.348Z",
+          "autoAnalysis": {
+            "version": "2.1",
+            "generatedAt": "2026-12-22T19:28:15.704Z",
+            "verdict": "NO_BET",
+            "pickIndex": null,
+            "pickName": null,
+            "probability": null,
+            "confidence": null,
+            "marketProbability": null,
+            "odds": null,
+            "edge": null,
+            "reasons": [
+              "Fuera del cupo diario de análisis profundo."
+            ],
+            "warnings": [],
+            "evidence": {}
+          }
+        },
+        {
+          "id": "free:58077",
+          "sourceId": 58077,
+          "tour": "ITF",
+          "draw": null,
+          "tournamentId": null,
+          "tournament": "W15 Antalya 13",
+          "tier": null,
+          "location": "Sede no publicada",
+          "hostCountry": null,
+          "surface": "clay",
+          "round": "R16",
+          "startAt": "2026-12-22T08:00:00.000Z",
+          "rawStart": "2026-12-22T08:00:00Z",
+          "timeVerified": true,
+          "localDay": "2026-12-22",
+          "scheduleNote": "Hora anunciada, sujeta a cambios",
+          "status": "unknown",
+          "score": null,
+          "players": [
+            {
+              "id": 49737,
+              "name": "Krupenina/ Voronina",
+              "country": null,
+              "ranking": null
+            },
+            {
+              "id": 48278,
+              "name": "Boehner/ Yoruk",
+              "country": null,
+              "ranking": null
+            }
+          ],
+          "odds": [
+            null,
+            null
+          ],
+          "oddsSource": null,
+          "sourceUrl": "https://livetennisapi.com/",
+          "sourceLabel": "Live Tennis API FREE",
+          "fetchedAt": "2026-12-22T19:28:12.348Z",
+          "autoAnalysis": {
+            "version": "2.1",
+            "generatedAt": "2026-12-22T19:28:15.704Z",
+            "verdict": "NO_BET",
+            "pickIndex": null,
+            "pickName": null,
+            "probability": null,
+            "confidence": null,
+            "marketProbability": null,
+            "odds": null,
+            "edge": null,
+            "reasons": [
+              "Dobles: fuera del modelo automático individual."
+            ],
+            "warnings": [],
+            "evidence": {}
+          }
+        },
+        {
+          "id": "free:58059",
+          "sourceId": 58059,
+          "tour": "ITF",
+          "draw": null,
+          "tournamentId": null,
+          "tournament": "M15 Antalya 13",
+          "tier": null,
+          "location": "Sede no publicada",
+          "hostCountry": null,
+          "surface": "clay",
+          "round": "R32",
+          "startAt": "2026-12-22T08:00:00.000Z",
+          "rawStart": "2026-12-22T08:00:00Z",
+          "timeVerified": true,
+          "localDay": "2026-12-22",
+          "scheduleNote": "Hora anunciada, sujeta a cambios",
+          "status": "unknown",
+          "score": null,
+          "players": [
+            {
+              "id": 12771,
+              "name": "A. Wagner",
+              "country": null,
+              "ranking": null
+            },
+            {
+              "id": 1996,
+              "name": "E. Kypriotis",
+              "country": null,
+              "ranking": null
+            }
+          ],
+          "odds": [
+            null,
+            null
+          ],
+          "oddsSource": null,
+          "sourceUrl": "https://livetennisapi.com/",
+          "sourceLabel": "Live Tennis API FREE",
+          "fetchedAt": "2026-12-22T19:28:12.349Z",
+          "autoAnalysis": {
+            "version": "2.1",
+            "generatedAt": "2026-12-22T19:28:15.704Z",
+            "verdict": "NO_BET",
+            "pickIndex": null,
+            "pickName": null,
+            "probability": null,
+            "confidence": null,
+            "marketProbability": null,
+            "odds": null,
+            "edge": null,
+            "reasons": [
+              "Fuera del cupo diario de análisis profundo."
+            ],
+            "warnings": [],
+            "evidence": {}
+          }
+        },
+        {
+          "id": "free:58060",
+          "sourceId": 58060,
+          "tour": "ITF",
+          "draw": null,
+          "tournamentId": null,
+          "tournament": "W15 Antalya 13",
+          "tier": null,
+          "location": "Sede no publicada",
+          "hostCountry": null,
+          "surface": "clay",
+          "round": "R32",
+          "startAt": "2026-12-22T08:00:00.000Z",
+          "rawStart": "2026-12-22T08:00:00Z",
+          "timeVerified": true,
+          "localDay": "2026-12-22",
+          "scheduleNote": "Hora anunciada, sujeta a cambios",
+          "status": "unknown",
+          "score": null,
+          "players": [
+            {
+              "id": 708,
+              "name": "A. Lacinova",
+              "country": null,
+              "ranking": null
+            },
+            {
+              "id": 11393,
+              "name": "P. Sviglerova",
+              "country": null,
+              "ranking": null
+            }
+          ],
+          "odds": [
+            null,
+            null
+          ],
+          "oddsSource": null,
+          "sourceUrl": "https://livetennisapi.com/",
+          "sourceLabel": "Live Tennis API FREE",
+          "fetchedAt": "2026-12-22T19:28:12.349Z",
+          "autoAnalysis": {
+            "version": "2.1",
+            "generatedAt": "2026-12-22T19:28:15.704Z",
+            "verdict": "NO_BET",
+            "pickIndex": null,
+            "pickName": null,
+            "probability": null,
+            "confidence": null,
+            "marketProbability": null,
+            "odds": null,
+            "edge": null,
+            "reasons": [
+              "Fuera del cupo diario de análisis profundo."
+            ],
+            "warnings": [],
+            "evidence": {}
+          }
+        },
+        {
+          "id": "free:58061",
+          "sourceId": 58061,
+          "tour": "ITF",
+          "draw": null,
+          "tournamentId": null,
+          "tournament": "W15 Antalya 13",
+          "tier": null,
+          "location": "Sede no publicada",
+          "hostCountry": null,
+          "surface": "clay",
+          "round": "R32",
+          "startAt": "2026-12-22T08:00:00.000Z",
+          "rawStart": "2026-12-22T08:00:00Z",
+          "timeVerified": true,
+          "localDay": "2026-12-22",
+          "scheduleNote": "Hora anunciada, sujeta a cambios",
+          "status": "unknown",
+          "score": null,
+          "players": [
+            {
+              "id": 2970,
+              "name": "A. Prisacariu",
+              "country": null,
+              "ranking": null
+            },
+            {
+              "id": 2684,
+              "name": "S. Kenzhibayeva",
+              "country": null,
+              "ranking": null
+            }
+          ],
+          "odds": [
+            null,
+            null
+          ],
+          "oddsSource": null,
+          "sourceUrl": "https://livetennisapi.com/",
+          "sourceLabel": "Live Tennis API FREE",
+          "fetchedAt": "2026-12-22T19:28:12.349Z",
+          "autoAnalysis": {
+            "version": "2.1",
+            "generatedAt": "2026-12-22T19:28:15.704Z",
+            "verdict": "NO_BET",
+            "pickIndex": null,
+            "pickName": null,
+            "probability": null,
+            "confidence": null,
+            "marketProbability": null,
+            "odds": null,
+            "edge": null,
+            "reasons": [
+              "Fuera del cupo diario de análisis profundo."
+            ],
+            "warnings": [],
+            "evidence": {}
+          }
+        },
+        {
+          "id": "free:58057",
+          "sourceId": 58057,
+          "tour": "ITF",
+          "draw": null,
+          "tournamentId": null,
+          "tournament": "M15 Antalya 13",
+          "tier": null,
+          "location": "Sede no publicada",
+          "hostCountry": null,
+          "surface": "clay",
+          "round": "R32",
+          "startAt": "2026-12-22T08:00:00.000Z",
+          "rawStart": "2026-12-22T08:00:00Z",
+          "timeVerified": true,
+          "localDay": "2026-12-22",
+          "scheduleNote": "Hora anunciada, sujeta a cambios",
+          "status": "unknown",
+          "score": null,
+          "players": [
+            {
+              "id": 2161,
+              "name": "D. Petrovic",
+              "country": null,
+              "ranking": null
+            },
+            {
+              "id": 12476,
+              "name": "N. Madaras",
+              "country": null,
+              "ranking": null
+            }
+          ],
+          "odds": [
+            null,
+            null
+          ],
+          "oddsSource": null,
+          "sourceUrl": "https://livetennisapi.com/",
+          "sourceLabel": "Live Tennis API FREE",
+          "fetchedAt": "2026-12-22T19:28:12.351Z",
+          "autoAnalysis": {
+            "version": "2.1",
+            "generatedAt": "2026-12-22T19:28:15.704Z",
+            "verdict": "NO_BET",
+            "pickIndex": null,
+            "pickName": null,
+            "probability": null,
+            "confidence": null,
+            "marketProbability": null,
+            "odds": null,
+            "edge": null,
+            "reasons": [
+              "Fuera del cupo diario de análisis profundo."
+            ],
+            "warnings": [],
+            "evidence": {}
+          }
+        },
+        {
+          "id": "free:58058",
+          "sourceId": 58058,
+          "tour": "ITF",
+          "draw": null,
+          "tournamentId": null,
+          "tournament": "M15 Antalya 13",
+          "tier": null,
+          "location": "Sede no publicada",
+          "hostCountry": null,
+          "surface": "clay",
+          "round": "R32",
+          "startAt": "2026-12-22T08:00:00.000Z",
+          "rawStart": "2026-12-22T08:00:00Z",
+          "timeVerified": true,
+          "localDay": "2026-12-22",
+          "scheduleNote": "Hora anunciada, sujeta a cambios",
+          "status": "unknown",
+          "score": null,
+          "players": [
+            {
+              "id": 879,
+              "name": "D. Popko",
+              "country": null,
+              "ranking": null
+            },
+            {
+              "id": 2245,
+              "name": "C. E. Tufekci",
+              "country": null,
+              "ranking": null
+            }
+          ],
+          "odds": [
+            null,
+            null
+          ],
+          "oddsSource": null,
+          "sourceUrl": "https://livetennisapi.com/",
+          "sourceLabel": "Live Tennis API FREE",
+          "fetchedAt": "2026-12-22T19:28:12.351Z",
+          "autoAnalysis": {
+            "version": "2.1",
+            "generatedAt": "2026-12-22T19:28:15.704Z",
+            "verdict": "NO_BET",
+            "pickIndex": null,
+            "pickName": null,
+            "probability": null,
+            "confidence": null,
+            "marketProbability": null,
+            "odds": null,
+            "edge": null,
+            "reasons": [
+              "Fuera del cupo diario de análisis profundo."
+            ],
+            "warnings": [],
+            "evidence": {}
+          }
+        },
+        {
+          "id": "free:58116",
+          "sourceId": 58116,
+          "tour": "ITF",
+          "draw": null,
+          "tournamentId": null,
+          "tournament": "W35 Pune",
+          "tier": null,
+          "location": "Sede no publicada",
+          "hostCountry": null,
+          "surface": "hard",
+          "round": null,
+          "startAt": "2026-12-22T08:05:00.000Z",
+          "rawStart": "2026-12-22T08:05:00Z",
+          "timeVerified": true,
+          "localDay": "2026-12-22",
+          "scheduleNote": "Hora anunciada, sujeta a cambios",
+          "status": "unknown",
+          "score": null,
+          "players": [
+            {
+              "id": 49728,
+              "name": "Dandu/ Shah",
+              "country": null,
+              "ranking": null
+            },
+            {
+              "id": 49729,
+              "name": "Goto/ Kuwata",
+              "country": null,
+              "ranking": null
+            }
+          ],
+          "odds": [
+            null,
+            null
+          ],
+          "oddsSource": null,
+          "sourceUrl": "https://livetennisapi.com/",
+          "sourceLabel": "Live Tennis API FREE",
+          "fetchedAt": "2026-12-22T19:28:12.351Z",
+          "autoAnalysis": {
+            "version": "2.1",
+            "generatedAt": "2026-12-22T19:28:15.704Z",
+            "verdict": "NO_BET",
+            "pickIndex": null,
+            "pickName": null,
+            "probability": null,
+            "confidence": null,
+            "marketProbability": null,
+            "odds": null,
+            "edge": null,
+            "reasons": [
+              "Dobles: fuera del modelo automático individual."
+            ],
+            "warnings": [],
+            "evidence": {}
+          }
+        },
+        {
+          "id": "free:58117",
+          "sourceId": 58117,
+          "tour": "ITF",
+          "draw": null,
+          "tournamentId": null,
+          "tournament": "W35 Pune",
+          "tier": null,
+          "location": "Sede no publicada",
+          "hostCountry": null,
+          "surface": "hard",
+          "round": null,
+          "startAt": "2026-12-22T08:20:00.000Z",
+          "rawStart": "2026-12-22T08:20:00Z",
+          "timeVerified": true,
+          "localDay": "2026-12-22",
+          "scheduleNote": "Hora anunciada, sujeta a cambios",
+          "status": "unknown",
+          "score": null,
+          "players": [
+            {
+              "id": 49725,
+              "name": "Ozeki/ Uchijima",
+              "country": null,
+              "ranking": null
+            },
+            {
+              "id": 49726,
+              "name": "Ingale/ Mundhe",
+              "country": null,
+              "ranking": null
+            }
+          ],
+          "odds": [
+            null,
+            null
+          ],
+          "oddsSource": null,
+          "sourceUrl": "https://livetennisapi.com/",
+          "sourceLabel": "Live Tennis API FREE",
+          "fetchedAt": "2026-12-22T19:28:12.351Z",
+          "autoAnalysis": {
+            "version": "2.1",
+            "generatedAt": "2026-12-22T19:28:15.704Z",
+            "verdict": "NO_BET",
+            "pickIndex": null,
+            "pickName": null,
+            "probability": null,
+            "confidence": null,
+            "marketProbability": null,
+            "odds": null,
+            "edge": null,
+            "reasons": [
+              "Dobles: fuera del modelo automático individual."
+            ],
+            "warnings": [],
+            "evidence": {}
+          }
+        },
+        {
+          "id": "free:58118",
+          "sourceId": 58118,
+          "tour": "ITF",
+          "draw": null,
+          "tournamentId": null,
+          "tournament": "W35 Pune",
+          "tier": null,
+          "location": "Sede no publicada",
+          "hostCountry": null,
+          "surface": "hard",
+          "round": null,
+          "startAt": "2026-12-22T09:10:00.000Z",
+          "rawStart": "2026-12-22T09:10:00Z",
+          "timeVerified": true,
+          "localDay": "2026-12-22",
+          "scheduleNote": "Hora anunciada, sujeta a cambios",
+          "status": "unknown",
+          "score": null,
+          "players": [
+            {
+              "id": 49297,
+              "name": "Nepliy/ Yuldasheva",
+              "country": null,
+              "ranking": null
+            },
+            {
+              "id": 49722,
+              "name": "Nitture/ Sadiq",
+              "country": null,
+              "ranking": null
+            }
+          ],
+          "odds": [
+            null,
+            null
+          ],
+          "oddsSource": null,
+          "sourceUrl": "https://livetennisapi.com/",
+          "sourceLabel": "Live Tennis API FREE",
+          "fetchedAt": "2026-12-22T19:28:12.351Z",
+          "autoAnalysis": {
+            "version": "2.1",
+            "generatedAt": "2026-12-22T19:28:15.704Z",
+            "verdict": "NO_BET",
+            "pickIndex": null,
+            "pickName": null,
+            "probability": null,
+            "confidence": null,
+            "marketProbability": null,
+            "odds": null,
+            "edge": null,
+            "reasons": [
+              "Dobles: fuera del modelo automático individual."
+            ],
+            "warnings": [],
+            "evidence": {}
+          }
+        },
+        {
+          "id": "free:58078",
+          "sourceId": 58078,
+          "tour": "ITF",
+          "draw": null,
+          "tournamentId": null,
+          "tournament": "W15 Antalya 13",
+          "tier": null,
+          "location": "Sede no publicada",
+          "hostCountry": null,
+          "surface": "clay",
+          "round": "R16",
+          "startAt": "2026-12-22T09:30:00.000Z",
+          "rawStart": "2026-12-22T09:30:00Z",
+          "timeVerified": true,
+          "localDay": "2026-12-22",
+          "scheduleNote": "Hora anunciada, sujeta a cambios",
+          "status": "unknown",
+          "score": null,
+          "players": [
+            {
+              "id": 49732,
+              "name": "Dogan/ Numanoglu",
+              "country": null,
+              "ranking": null
+            },
+            {
+              "id": 49733,
+              "name": "Garnevska/ Ulueren",
+              "country": null,
+              "ranking": null
+            }
+          ],
+          "odds": [
+            null,
+            null
+          ],
+          "oddsSource": null,
+          "sourceUrl": "https://livetennisapi.com/",
+          "sourceLabel": "Live Tennis API FREE",
+          "fetchedAt": "2026-12-22T19:28:12.348Z",
+          "autoAnalysis": {
+            "version": "2.1",
+            "generatedAt": "2026-12-22T19:28:15.704Z",
+            "verdict": "NO_BET",
+            "pickIndex": null,
+            "pickName": null,
+            "probability": null,
+            "confidence": null,
+            "marketProbability": null,
+            "odds": null,
+            "edge": null,
+            "reasons": [
+              "Dobles: fuera del modelo automático individual."
+            ],
+            "warnings": [],
+            "evidence": {}
+          }
+        },
+        {
+          "id": "free:58065",
+          "sourceId": 58065,
+          "tour": "ITF",
+          "draw": null,
+          "tournamentId": null,
+          "tournament": "M15 Antalya 13",
+          "tier": null,
+          "location": "Sede no publicada",
+          "hostCountry": null,
+          "surface": "clay",
+          "round": "R16",
+          "startAt": "2026-12-22T09:30:00.000Z",
+          "rawStart": "2026-12-22T09:30:00Z",
+          "timeVerified": true,
+          "localDay": "2026-12-22",
+          "scheduleNote": "Hora anunciada, sujeta a cambios",
+          "status": "unknown",
+          "score": null,
+          "players": [
+            {
+              "id": 37634,
+              "name": "Kolninov/ Savelov",
+              "country": null,
+              "ranking": null
+            },
+            {
+              "id": 49616,
+              "name": "Shylov/ Stepanov",
+              "country": null,
+              "ranking": null
+            }
+          ],
+          "odds": [
+            null,
+            null
+          ],
+          "oddsSource": null,
+          "sourceUrl": "https://livetennisapi.com/",
+          "sourceLabel": "Live Tennis API FREE",
+          "fetchedAt": "2026-12-22T19:28:12.351Z",
+          "autoAnalysis": {
+            "version": "2.1",
+            "generatedAt": "2026-12-22T19:28:15.704Z",
+            "verdict": "NO_BET",
+            "pickIndex": null,
+            "pickName": null,
+            "probability": null,
+            "confidence": null,
+            "marketProbability": null,
+            "odds": null,
+            "edge": null,
+            "reasons": [
+              "Dobles: fuera del modelo automático individual."
+            ],
+            "warnings": [],
+            "evidence": {}
+          }
+        },
+        {
+          "id": "free:58120",
+          "sourceId": 58120,
+          "tour": "ITF",
+          "draw": null,
+          "tournamentId": null,
+          "tournament": "M15 Antalya 13",
+          "tier": null,
+          "location": "Sede no publicada",
+          "hostCountry": null,
+          "surface": "clay",
+          "round": null,
+          "startAt": "2026-12-22T09:30:00.000Z",
+          "rawStart": "2026-12-22T09:30:00Z",
+          "timeVerified": true,
+          "localDay": "2026-12-22",
+          "scheduleNote": "Hora anunciada, sujeta a cambios",
+          "status": "unknown",
+          "score": null,
+          "players": [
+            {
+              "id": 49797,
+              "name": "Radjenovic/ Yazdani",
+              "country": null,
+              "ranking": null
+            },
+            {
+              "id": 49614,
+              "name": "Chistiakov/ Sosedkin",
+              "country": null,
+              "ranking": null
+            }
+          ],
+          "odds": [
+            null,
+            null
+          ],
+          "oddsSource": null,
+          "sourceUrl": "https://livetennisapi.com/",
+          "sourceLabel": "Live Tennis API FREE",
+          "fetchedAt": "2026-12-22T19:28:12.352Z",
+          "autoAnalysis": {
+            "version": "2.1",
+            "generatedAt": "2026-12-22T19:28:15.704Z",
+            "verdict": "NO_BET",
+            "pickIndex": null,
+            "pickName": null,
+            "probability": null,
+            "confidence": null,
+            "marketProbability": null,
+            "odds": null,
+            "edge": null,
+            "reasons": [
+              "Dobles: fuera del modelo automático individual."
+            ],
+            "warnings": [],
+            "evidence": {}
+          }
+        },
+        {
+          "id": "free:58066",
+          "sourceId": 58066,
+          "tour": "ITF",
+          "draw": null,
+          "tournamentId": null,
+          "tournament": "M15 Antalya 13",
+          "tier": null,
+          "location": "Sede no publicada",
+          "hostCountry": null,
+          "surface": "clay",
+          "round": "R16",
+          "startAt": "2026-12-22T10:00:00.000Z",
+          "rawStart": "2026-12-22T10:00:00Z",
+          "timeVerified": true,
+          "localDay": "2026-12-22",
+          "scheduleNote": "Hora anunciada, sujeta a cambios",
+          "status": "unknown",
+          "score": null,
+          "players": [
+            {
+              "id": 49759,
+              "name": "Gokpinar/ Oktay",
+              "country": null,
+              "ranking": null
+            },
+            {
+              "id": 49760,
+              "name": "Ciric/ Jovic",
+              "country": null,
+              "ranking": null
+            }
+          ],
+          "odds": [
+            null,
+            null
+          ],
+          "oddsSource": null,
+          "sourceUrl": "https://livetennisapi.com/",
+          "sourceLabel": "Live Tennis API FREE",
+          "fetchedAt": "2026-12-22T19:28:12.351Z",
+          "autoAnalysis": {
+            "version": "2.1",
+            "generatedAt": "2026-12-22T19:28:15.704Z",
+            "verdict": "NO_BET",
+            "pickIndex": null,
+            "pickName": null,
+            "probability": null,
+            "confidence": null,
+            "marketProbability": null,
+            "odds": null,
+            "edge": null,
+            "reasons": [
+              "Dobles: fuera del modelo automático individual."
+            ],
+            "warnings": [],
+            "evidence": {}
+          }
+        },
+        {
+          "id": "free:58119",
+          "sourceId": 58119,
+          "tour": "ITF",
+          "draw": null,
+          "tournamentId": null,
+          "tournament": "W35 Pune",
+          "tier": null,
+          "location": "Sede no publicada",
+          "hostCountry": null,
+          "surface": "hard",
+          "round": null,
+          "startAt": "2026-12-22T10:20:00.000Z",
+          "rawStart": "2026-12-22T10:20:00Z",
+          "timeVerified": true,
+          "localDay": "2026-12-22",
+          "scheduleNote": "Hora anunciada, sujeta a cambios",
+          "status": "unknown",
+          "score": null,
+          "players": [
+            {
+              "id": 49723,
+              "name": "Reusch/ Seidel",
+              "country": null,
+              "ranking": null
+            },
+            {
+              "id": 49724,
+              "name": "Shinde/ Yamazaki",
+              "country": null,
+              "ranking": null
+            }
+          ],
+          "odds": [
+            null,
+            null
+          ],
+          "oddsSource": null,
+          "sourceUrl": "https://livetennisapi.com/",
+          "sourceLabel": "Live Tennis API FREE",
+          "fetchedAt": "2026-12-22T19:28:12.351Z",
+          "autoAnalysis": {
+            "version": "2.1",
+            "generatedAt": "2026-12-22T19:28:15.704Z",
+            "verdict": "NO_BET",
+            "pickIndex": null,
+            "pickName": null,
+            "probability": null,
+            "confidence": null,
+            "marketProbability": null,
+            "odds": null,
+            "edge": null,
+            "reasons": [
+              "Dobles: fuera del modelo automático individual."
+            ],
+            "warnings": [],
+            "evidence": {}
+          }
+        },
+        {
+          "id": "free:58080",
+          "sourceId": 58080,
+          "tour": "ITF",
+          "draw": null,
+          "tournamentId": null,
+          "tournament": "W15 Antalya 13",
+          "tier": null,
+          "location": "Sede no publicada",
+          "hostCountry": null,
+          "surface": "clay",
+          "round": "R16",
+          "startAt": "2026-12-22T12:00:00.000Z",
+          "rawStart": "2026-12-22T12:00:00Z",
+          "timeVerified": true,
+          "localDay": "2026-12-22",
+          "scheduleNote": "Hora anunciada, sujeta a cambios",
+          "status": "unknown",
+          "score": null,
+          "players": [
+            {
+              "id": 49738,
+              "name": "Kartseva/ Zyryanova",
+              "country": null,
+              "ranking": null
+            },
+            {
+              "id": 49739,
+              "name": "Bianchi/ Nalbant",
+              "country": null,
+              "ranking": null
+            }
+          ],
+          "odds": [
+            null,
+            null
+          ],
+          "oddsSource": null,
+          "sourceUrl": "https://livetennisapi.com/",
+          "sourceLabel": "Live Tennis API FREE",
+          "fetchedAt": "2026-12-22T19:28:12.351Z",
+          "autoAnalysis": {
+            "version": "2.1",
+            "generatedAt": "2026-12-22T19:28:15.704Z",
+            "verdict": "NO_BET",
+            "pickIndex": null,
+            "pickName": null,
+            "probability": null,
+            "confidence": null,
+            "marketProbability": null,
+            "odds": null,
+            "edge": null,
+            "reasons": [
+              "Dobles: fuera del modelo automático individual."
+            ],
+            "warnings": [],
+            "evidence": {}
+          }
+        },
+        {
+          "id": "free:58076",
+          "sourceId": 58076,
+          "tour": "ITF",
+          "draw": null,
+          "tournamentId": null,
+          "tournament": "M15 Monastir 45",
+          "tier": null,
+          "location": "Sede no publicada",
+          "hostCountry": null,
+          "surface": "hard",
+          "round": "R16",
+          "startAt": "2026-12-22T12:30:00.000Z",
+          "rawStart": "2026-12-22T12:30:00Z",
+          "timeVerified": true,
+          "localDay": "2026-12-22",
+          "scheduleNote": "Hora anunciada, sujeta a cambios",
+          "status": "unknown",
+          "score": null,
+          "players": [
+            {
+              "id": 49781,
+              "name": "Meinertz/ Reilly",
+              "country": null,
+              "ranking": null
+            },
+            {
+              "id": 49782,
+              "name": "Kukasian/ Smiej",
+              "country": null,
+              "ranking": null
+            }
+          ],
+          "odds": [
+            null,
+            null
+          ],
+          "oddsSource": null,
+          "sourceUrl": "https://livetennisapi.com/",
+          "sourceLabel": "Live Tennis API FREE",
+          "fetchedAt": "2026-12-22T19:28:12.348Z",
+          "autoAnalysis": {
+            "version": "2.1",
+            "generatedAt": "2026-12-22T19:28:15.704Z",
+            "verdict": "NO_BET",
+            "pickIndex": null,
+            "pickName": null,
+            "probability": null,
+            "confidence": null,
+            "marketProbability": null,
+            "odds": null,
+            "edge": null,
+            "reasons": [
+              "Dobles: fuera del modelo automático individual."
+            ],
+            "warnings": [],
+            "evidence": {}
+          }
+        },
+        {
+          "id": "free:58079",
+          "sourceId": 58079,
+          "tour": "ITF",
+          "draw": null,
+          "tournamentId": null,
+          "tournament": "W15 Antalya 13",
+          "tier": null,
+          "location": "Sede no publicada",
+          "hostCountry": null,
+          "surface": "clay",
+          "round": "R16",
+          "startAt": "2026-12-22T12:30:00.000Z",
+          "rawStart": "2026-12-22T12:30:00Z",
+          "timeVerified": true,
+          "localDay": "2026-12-22",
+          "scheduleNote": "Hora anunciada, sujeta a cambios",
+          "status": "unknown",
+          "score": null,
+          "players": [
+            {
+              "id": 49788,
+              "name": "Kaynak/ Shabanpour",
+              "country": null,
+              "ranking": null
+            },
+            {
+              "id": 49790,
+              "name": "Akan/ Oz",
+              "country": null,
+              "ranking": null
+            }
+          ],
+          "odds": [
+            null,
+            null
+          ],
+          "oddsSource": null,
+          "sourceUrl": "https://livetennisapi.com/",
+          "sourceLabel": "Live Tennis API FREE",
+          "fetchedAt": "2026-12-22T19:28:12.348Z",
+          "autoAnalysis": {
+            "version": "2.1",
+            "generatedAt": "2026-12-22T19:28:15.704Z",
+            "verdict": "NO_BET",
+            "pickIndex": null,
+            "pickName": null,
+            "probability": null,
+            "confidence": null,
+            "marketProbability": null,
+            "odds": null,
+            "edge": null,
+            "reasons": [
+              "Dobles: fuera del modelo automático individual."
+            ],
+            "warnings": [],
+            "evidence": {}
+          }
+        },
+        {
+          "id": "free:58082",
+          "sourceId": 58082,
+          "tour": "ITF",
+          "draw": null,
+          "tournamentId": null,
+          "tournament": "W15 Monastir 37",
+          "tier": null,
+          "location": "Sede no publicada",
+          "hostCountry": null,
+          "surface": "hard",
+          "round": "R16",
+          "startAt": "2026-12-22T12:30:00.000Z",
+          "rawStart": "2026-12-22T12:30:00Z",
+          "timeVerified": true,
+          "localDay": "2026-12-22",
+          "scheduleNote": "Hora anunciada, sujeta a cambios",
+          "status": "unknown",
+          "score": null,
+          "players": [
+            {
+              "id": 49750,
+              "name": "Banks/ Bhopal",
+              "country": null,
+              "ranking": null
+            },
+            {
+              "id": 49751,
+              "name": "Kumru/ Podhajecka",
+              "country": null,
+              "ranking": null
+            }
+          ],
+          "odds": [
+            null,
+            null
+          ],
+          "oddsSource": null,
+          "sourceUrl": "https://livetennisapi.com/",
+          "sourceLabel": "Live Tennis API FREE",
+          "fetchedAt": "2026-12-22T19:28:12.348Z",
+          "autoAnalysis": {
+            "version": "2.1",
+            "generatedAt": "2026-12-22T19:28:15.704Z",
+            "verdict": "NO_BET",
+            "pickIndex": null,
+            "pickName": null,
+            "probability": null,
+            "confidence": null,
+            "marketProbability": null,
+            "odds": null,
+            "edge": null,
+            "reasons": [
+              "Dobles: fuera del modelo automático individual."
+            ],
+            "warnings": [],
+            "evidence": {}
+          }
+        },
+        {
+          "id": "free:58088",
+          "sourceId": 58088,
+          "tour": "ITF",
+          "draw": null,
+          "tournamentId": null,
+          "tournament": "W15 Monastir 37",
+          "tier": null,
+          "location": "Sede no publicada",
+          "hostCountry": null,
+          "surface": "hard",
+          "round": "R16",
+          "startAt": "2026-12-22T12:30:00.000Z",
+          "rawStart": "2026-12-22T12:30:00Z",
+          "timeVerified": true,
+          "localDay": "2026-12-22",
+          "scheduleNote": "Hora anunciada, sujeta a cambios",
+          "status": "unknown",
+          "score": null,
+          "players": [
+            {
+              "id": 49745,
+              "name": "Moneva/ Vosloo",
+              "country": null,
+              "ranking": null
+            },
+            {
+              "id": 49746,
+              "name": "Dotsenko/ Pawelska",
+              "country": null,
+              "ranking": null
+            }
+          ],
+          "odds": [
+            null,
+            null
+          ],
+          "oddsSource": null,
+          "sourceUrl": "https://livetennisapi.com/",
+          "sourceLabel": "Live Tennis API FREE",
+          "fetchedAt": "2026-12-22T19:28:12.349Z",
+          "autoAnalysis": {
+            "version": "2.1",
+            "generatedAt": "2026-12-22T19:28:15.704Z",
+            "verdict": "NO_BET",
+            "pickIndex": null,
+            "pickName": null,
+            "probability": null,
+            "confidence": null,
+            "marketProbability": null,
+            "odds": null,
+            "edge": null,
+            "reasons": [
+              "Dobles: fuera del modelo automático individual."
+            ],
+            "warnings": [],
+            "evidence": {}
+          }
+        },
+        {
+          "id": "free:58083",
+          "sourceId": 58083,
+          "tour": "ITF",
+          "draw": null,
+          "tournamentId": null,
+          "tournament": "W15 Monastir 37",
+          "tier": null,
+          "location": "Sede no publicada",
+          "hostCountry": null,
+          "surface": "hard",
+          "round": "R16",
+          "startAt": "2026-12-22T12:30:00.000Z",
+          "rawStart": "2026-12-22T12:30:00Z",
+          "timeVerified": true,
+          "localDay": "2026-12-22",
+          "scheduleNote": "Hora anunciada, sujeta a cambios",
+          "status": "unknown",
+          "score": null,
+          "players": [
+            {
+              "id": 49747,
+              "name": "Attig/ Houas",
+              "country": null,
+              "ranking": null
+            },
+            {
+              "id": 49748,
+              "name": "Brunet-Brady/ Gaillard",
+              "country": null,
+              "ranking": null
+            }
+          ],
+          "odds": [
+            null,
+            null
+          ],
+          "oddsSource": null,
+          "sourceUrl": "https://livetennisapi.com/",
+          "sourceLabel": "Live Tennis API FREE",
+          "fetchedAt": "2026-12-22T19:28:12.351Z",
+          "autoAnalysis": {
+            "version": "2.1",
+            "generatedAt": "2026-12-22T19:28:15.704Z",
+            "verdict": "NO_BET",
+            "pickIndex": null,
+            "pickName": null,
+            "probability": null,
+            "confidence": null,
+            "marketProbability": null,
+            "odds": null,
+            "edge": null,
+            "reasons": [
+              "Dobles: fuera del modelo automático individual."
+            ],
+            "warnings": [],
+            "evidence": {}
+          }
+        },
+        {
+          "id": "free:58073",
+          "sourceId": 58073,
+          "tour": "ITF",
+          "draw": null,
+          "tournamentId": null,
+          "tournament": "M15 Monastir 45",
+          "tier": null,
+          "location": "Sede no publicada",
+          "hostCountry": null,
+          "surface": "hard",
+          "round": "R16",
+          "startAt": "2026-12-22T12:30:00.000Z",
+          "rawStart": "2026-12-22T12:30:00Z",
+          "timeVerified": true,
+          "localDay": "2026-12-22",
+          "scheduleNote": "Hora anunciada, sujeta a cambios",
+          "status": "unknown",
+          "score": null,
+          "players": [
+            {
+              "id": 42596,
+              "name": "Chen/ Zhang",
+              "country": null,
+              "ranking": null
+            },
+            {
+              "id": 49780,
+              "name": "El-Qurneh/ Idrees",
+              "country": null,
+              "ranking": null
+            }
+          ],
+          "odds": [
+            null,
+            null
+          ],
+          "oddsSource": null,
+          "sourceUrl": "https://livetennisapi.com/",
+          "sourceLabel": "Live Tennis API FREE",
+          "fetchedAt": "2026-12-22T19:28:12.351Z",
+          "autoAnalysis": {
+            "version": "2.1",
+            "generatedAt": "2026-12-22T19:28:15.704Z",
+            "verdict": "NO_BET",
+            "pickIndex": null,
+            "pickName": null,
+            "probability": null,
+            "confidence": null,
+            "marketProbability": null,
+            "odds": null,
+            "edge": null,
+            "reasons": [
+              "Dobles: fuera del modelo automático individual."
+            ],
+            "warnings": [],
+            "evidence": {}
+          }
+        },
+        {
+          "id": "free:58084",
+          "sourceId": 58084,
+          "tour": "ITF",
+          "draw": null,
+          "tournamentId": null,
+          "tournament": "W15 Monastir 37",
+          "tier": null,
+          "location": "Sede no publicada",
+          "hostCountry": null,
+          "surface": "hard",
+          "round": "R16",
+          "startAt": "2026-12-22T12:30:00.000Z",
+          "rawStart": "2026-12-22T12:30:00Z",
+          "timeVerified": true,
+          "localDay": "2026-12-22",
+          "scheduleNote": "Hora anunciada, sujeta a cambios",
+          "status": "unknown",
+          "score": null,
+          "players": [
+            {
+              "id": 49740,
+              "name": "Fusil/ Skopintseva",
+              "country": null,
+              "ranking": null
+            },
+            {
+              "id": 49741,
+              "name": "Dal/ Ezzat",
+              "country": null,
+              "ranking": null
+            }
+          ],
+          "odds": [
+            null,
+            null
+          ],
+          "oddsSource": null,
+          "sourceUrl": "https://livetennisapi.com/",
+          "sourceLabel": "Live Tennis API FREE",
+          "fetchedAt": "2026-12-22T19:28:12.351Z",
+          "autoAnalysis": {
+            "version": "2.1",
+            "generatedAt": "2026-12-22T19:28:15.704Z",
+            "verdict": "NO_BET",
+            "pickIndex": null,
+            "pickName": null,
+            "probability": null,
+            "confidence": null,
+            "marketProbability": null,
+            "odds": null,
+            "edge": null,
+            "reasons": [
+              "Dobles: fuera del modelo automático individual."
+            ],
+            "warnings": [],
+            "evidence": {}
+          }
+        },
+        {
+          "id": "free:58064",
+          "sourceId": 58064,
+          "tour": "ITF",
+          "draw": null,
+          "tournamentId": null,
+          "tournament": "M15 Antalya 13",
+          "tier": null,
+          "location": "Sede no publicada",
+          "hostCountry": null,
+          "surface": "clay",
+          "round": "R16",
+          "startAt": "2026-12-22T12:30:00.000Z",
+          "rawStart": "2026-12-22T12:30:00Z",
+          "timeVerified": true,
+          "localDay": "2026-12-22",
+          "scheduleNote": "Hora anunciada, sujeta a cambios",
+          "status": "unknown",
+          "score": null,
+          "players": [
+            {
+              "id": 49757,
+              "name": "Galea/ Langerhuizen",
+              "country": null,
+              "ranking": null
+            },
+            {
+              "id": 49758,
+              "name": "Chetverikov/ Di Vita",
+              "country": null,
+              "ranking": null
+            }
+          ],
+          "odds": [
+            null,
+            null
+          ],
+          "oddsSource": null,
+          "sourceUrl": "https://livetennisapi.com/",
+          "sourceLabel": "Live Tennis API FREE",
+          "fetchedAt": "2026-12-22T19:28:12.352Z",
+          "autoAnalysis": {
+            "version": "2.1",
+            "generatedAt": "2026-12-22T19:28:15.704Z",
+            "verdict": "NO_BET",
+            "pickIndex": null,
+            "pickName": null,
+            "probability": null,
+            "confidence": null,
+            "marketProbability": null,
+            "odds": null,
+            "edge": null,
+            "reasons": [
+              "Dobles: fuera del modelo automático individual."
+            ],
+            "warnings": [],
+            "evidence": {}
+          }
+        },
+        {
+          "id": "free:58086",
+          "sourceId": 58086,
+          "tour": "ITF",
+          "draw": null,
+          "tournamentId": null,
+          "tournament": "W15 Monastir 37",
+          "tier": null,
+          "location": "Sede no publicada",
+          "hostCountry": null,
+          "surface": "hard",
+          "round": "R16",
+          "startAt": "2026-12-22T12:45:00.000Z",
+          "rawStart": "2026-12-22T12:45:00Z",
+          "timeVerified": true,
+          "localDay": "2026-12-22",
+          "scheduleNote": "Hora anunciada, sujeta a cambios",
+          "status": "unknown",
+          "score": null,
+          "players": [
+            {
+              "id": 49359,
+              "name": "Chen/ Ren",
+              "country": null,
+              "ranking": null
+            },
+            {
+              "id": 6989,
+              "name": "Iancu/ Puiac",
+              "country": null,
+              "ranking": null
+            }
+          ],
+          "odds": [
+            null,
+            null
+          ],
+          "oddsSource": null,
+          "sourceUrl": "https://livetennisapi.com/",
+          "sourceLabel": "Live Tennis API FREE",
+          "fetchedAt": "2026-12-22T19:28:12.349Z",
+          "autoAnalysis": {
+            "version": "2.1",
+            "generatedAt": "2026-12-22T19:28:15.704Z",
+            "verdict": "NO_BET",
+            "pickIndex": null,
+            "pickName": null,
+            "probability": null,
+            "confidence": null,
+            "marketProbability": null,
+            "odds": null,
+            "edge": null,
+            "reasons": [
+              "Dobles: fuera del modelo automático individual."
+            ],
+            "warnings": [],
+            "evidence": {}
+          }
+        },
+        {
+          "id": "free:58089",
+          "sourceId": 58089,
+          "tour": "ITF",
+          "draw": null,
+          "tournamentId": null,
+          "tournament": "W15 Monastir 37",
+          "tier": null,
+          "location": "Sede no publicada",
+          "hostCountry": null,
+          "surface": "hard",
+          "round": "R16",
+          "startAt": "2026-12-22T12:45:00.000Z",
+          "rawStart": "2026-12-22T12:45:00Z",
+          "timeVerified": true,
+          "localDay": "2026-12-22",
+          "scheduleNote": "Hora anunciada, sujeta a cambios",
+          "status": "unknown",
+          "score": null,
+          "players": [
+            {
+              "id": 49752,
+              "name": "Artemeva/ Zabolotnaia",
+              "country": null,
+              "ranking": null
+            },
+            {
+              "id": 49753,
+              "name": "Kapcia/ RuoXi",
+              "country": null,
+              "ranking": null
+            }
+          ],
+          "odds": [
+            null,
+            null
+          ],
+          "oddsSource": null,
+          "sourceUrl": "https://livetennisapi.com/",
+          "sourceLabel": "Live Tennis API FREE",
+          "fetchedAt": "2026-12-22T19:28:12.352Z",
+          "autoAnalysis": {
+            "version": "2.1",
+            "generatedAt": "2026-12-22T19:28:15.704Z",
+            "verdict": "NO_BET",
+            "pickIndex": null,
+            "pickName": null,
+            "probability": null,
+            "confidence": null,
+            "marketProbability": null,
+            "odds": null,
+            "edge": null,
+            "reasons": [
+              "Dobles: fuera del modelo automático individual."
+            ],
+            "warnings": [],
+            "evidence": {}
+          }
+        },
+        {
+          "id": "free:58069",
+          "sourceId": 58069,
+          "tour": "ITF",
+          "draw": null,
+          "tournamentId": null,
+          "tournament": "M15 Monastir 45",
+          "tier": null,
+          "location": "Sede no publicada",
+          "hostCountry": null,
+          "surface": "hard",
+          "round": "R16",
+          "startAt": "2026-12-22T13:30:00.000Z",
+          "rawStart": "2026-12-22T13:30:00Z",
+          "timeVerified": true,
+          "localDay": "2026-12-22",
+          "scheduleNote": "Hora anunciada, sujeta a cambios",
+          "status": "unknown",
+          "score": null,
+          "players": [
+            {
+              "id": 49783,
+              "name": "Abibsi/ Qabazard",
+              "country": null,
+              "ranking": null
+            },
+            {
+              "id": 49784,
+              "name": "Svetlakou/ Tsetlin",
+              "country": null,
+              "ranking": null
+            }
+          ],
+          "odds": [
+            null,
+            null
+          ],
+          "oddsSource": null,
+          "sourceUrl": "https://livetennisapi.com/",
+          "sourceLabel": "Live Tennis API FREE",
+          "fetchedAt": "2026-12-22T19:28:12.350Z",
+          "autoAnalysis": {
+            "version": "2.1",
+            "generatedAt": "2026-12-22T19:28:15.704Z",
+            "verdict": "NO_BET",
+            "pickIndex": null,
+            "pickName": null,
+            "probability": null,
+            "confidence": null,
+            "marketProbability": null,
+            "odds": null,
+            "edge": null,
+            "reasons": [
+              "Dobles: fuera del modelo automático individual."
+            ],
+            "warnings": [],
+            "evidence": {}
+          }
+        },
+        {
+          "id": "free:58087",
+          "sourceId": 58087,
+          "tour": "ITF",
+          "draw": null,
+          "tournamentId": null,
+          "tournament": "W15 Monastir 37",
+          "tier": null,
+          "location": "Sede no publicada",
+          "hostCountry": null,
+          "surface": "hard",
+          "round": "R16",
+          "startAt": "2026-12-22T13:45:00.000Z",
+          "rawStart": "2026-12-22T13:45:00Z",
+          "timeVerified": true,
+          "localDay": "2026-12-22",
+          "scheduleNote": "Hora anunciada, sujeta a cambios",
+          "status": "unknown",
+          "score": null,
+          "players": [
+            {
+              "id": 49743,
+              "name": "Garakani/ Semenistaja",
+              "country": null,
+              "ranking": null
+            },
+            {
+              "id": 49744,
+              "name": "Bill/ Pilaguano Chicue",
+              "country": null,
+              "ranking": null
+            }
+          ],
+          "odds": [
+            null,
+            null
+          ],
+          "oddsSource": null,
+          "sourceUrl": "https://livetennisapi.com/",
+          "sourceLabel": "Live Tennis API FREE",
+          "fetchedAt": "2026-12-22T19:28:12.349Z",
+          "autoAnalysis": {
+            "version": "2.1",
+            "generatedAt": "2026-12-22T19:28:15.704Z",
+            "verdict": "NO_BET",
+            "pickIndex": null,
+            "pickName": null,
+            "probability": null,
+            "confidence": null,
+            "marketProbability": null,
+            "odds": null,
+            "edge": null,
+            "reasons": [
+              "Dobles: fuera del modelo automático individual."
+            ],
+            "warnings": [],
+            "evidence": {}
+          }
+        },
+        {
+          "id": "free:58085",
+          "sourceId": 58085,
+          "tour": "ITF",
+          "draw": null,
+          "tournamentId": null,
+          "tournament": "W15 Monastir 37",
+          "tier": null,
+          "location": "Sede no publicada",
+          "hostCountry": null,
+          "surface": "hard",
+          "round": "R16",
+          "startAt": "2026-12-22T14:00:00.000Z",
+          "rawStart": "2026-12-22T14:00:00Z",
+          "timeVerified": true,
+          "localDay": "2026-12-22",
+          "scheduleNote": "Hora anunciada, sujeta a cambios",
+          "status": "unknown",
+          "score": null,
+          "players": [
+            {
+              "id": 49742,
+              "name": "El Sayed/ Jialin",
+              "country": null,
+              "ranking": null
+            },
+            {
+              "id": 49048,
+              "name": "Bendhia/ Boussaffir",
+              "country": null,
+              "ranking": null
+            }
+          ],
+          "odds": [
+            null,
+            null
+          ],
+          "oddsSource": null,
+          "sourceUrl": "https://livetennisapi.com/",
+          "sourceLabel": "Live Tennis API FREE",
+          "fetchedAt": "2026-12-22T19:28:12.349Z",
+          "autoAnalysis": {
+            "version": "2.1",
+            "generatedAt": "2026-12-22T19:28:15.704Z",
+            "verdict": "NO_BET",
+            "pickIndex": null,
+            "pickName": null,
+            "probability": null,
+            "confidence": null,
+            "marketProbability": null,
+            "odds": null,
+            "edge": null,
+            "reasons": [
+              "Dobles: fuera del modelo automático individual."
+            ],
+            "warnings": [],
+            "evidence": {}
+          }
+        },
+        {
+          "id": "free:58070",
+          "sourceId": 58070,
+          "tour": "ITF",
+          "draw": null,
+          "tournamentId": null,
+          "tournament": "M15 Monastir 45",
+          "tier": null,
+          "location": "Sede no publicada",
+          "hostCountry": null,
+          "surface": "hard",
+          "round": "R16",
+          "startAt": "2026-12-22T14:15:00.000Z",
+          "rawStart": "2026-12-22T14:15:00Z",
+          "timeVerified": true,
+          "localDay": "2026-12-22",
+          "scheduleNote": "Hora anunciada, sujeta a cambios",
+          "status": "unknown",
+          "score": null,
+          "players": [
+            {
+              "id": 49776,
+              "name": "Bosio/ Campese",
+              "country": null,
+              "ranking": null
+            },
+            {
+              "id": 49777,
+              "name": "Robert/ Zick",
+              "country": null,
+              "ranking": null
+            }
+          ],
+          "odds": [
+            null,
+            null
+          ],
+          "oddsSource": null,
+          "sourceUrl": "https://livetennisapi.com/",
+          "sourceLabel": "Live Tennis API FREE",
+          "fetchedAt": "2026-12-22T19:28:12.350Z",
+          "autoAnalysis": {
+            "version": "2.1",
+            "generatedAt": "2026-12-22T19:28:15.704Z",
+            "verdict": "NO_BET",
+            "pickIndex": null,
+            "pickName": null,
+            "probability": null,
+            "confidence": null,
+            "marketProbability": null,
+            "odds": null,
+            "edge": null,
+            "reasons": [
+              "Dobles: fuera del modelo automático individual."
+            ],
+            "warnings": [],
+            "evidence": {}
+          }
+        },
+        {
+          "id": "free:58072",
+          "sourceId": 58072,
+          "tour": "ITF",
+          "draw": null,
+          "tournamentId": null,
+          "tournament": "M15 Monastir 45",
+          "tier": null,
+          "location": "Sede no publicada",
+          "hostCountry": null,
+          "surface": "hard",
+          "round": "R16",
+          "startAt": "2026-12-22T14:15:00.000Z",
+          "rawStart": "2026-12-22T14:15:00Z",
+          "timeVerified": true,
+          "localDay": "2026-12-22",
+          "scheduleNote": "Hora anunciada, sujeta a cambios",
+          "status": "unknown",
+          "score": null,
+          "players": [
+            {
+              "id": 42600,
+              "name": "Nagoudi/ Nesterov",
+              "country": null,
+              "ranking": null
+            },
+            {
+              "id": 49775,
+              "name": "Hamza Reguig/ Oueslati",
+              "country": null,
+              "ranking": null
+            }
+          ],
+          "odds": [
+            null,
+            null
+          ],
+          "oddsSource": null,
+          "sourceUrl": "https://livetennisapi.com/",
+          "sourceLabel": "Live Tennis API FREE",
+          "fetchedAt": "2026-12-22T19:28:12.350Z",
+          "autoAnalysis": {
+            "version": "2.1",
+            "generatedAt": "2026-12-22T19:28:15.704Z",
+            "verdict": "NO_BET",
+            "pickIndex": null,
+            "pickName": null,
+            "probability": null,
+            "confidence": null,
+            "marketProbability": null,
+            "odds": null,
+            "edge": null,
+            "reasons": [
+              "Dobles: fuera del modelo automático individual."
+            ],
+            "warnings": [],
+            "evidence": {}
+          }
+        },
+        {
+          "id": "free:58067",
+          "sourceId": 58067,
+          "tour": "ITF",
+          "draw": null,
+          "tournamentId": null,
+          "tournament": "M15 Antalya 13",
+          "tier": null,
+          "location": "Sede no publicada",
+          "hostCountry": null,
+          "surface": "clay",
+          "round": "R16",
+          "startAt": "2026-12-22T14:30:00.000Z",
+          "rawStart": "2026-12-22T14:30:00Z",
+          "timeVerified": true,
+          "localDay": "2026-12-22",
+          "scheduleNote": "Hora anunciada, sujeta a cambios",
+          "status": "unknown",
+          "score": null,
+          "players": [
+            {
+              "id": 47869,
+              "name": "Fufygin/ Saritas",
+              "country": null,
+              "ranking": null
+            },
+            {
+              "id": 49754,
+              "name": "Mujakic/ Petrovic",
+              "country": null,
+              "ranking": null
+            }
+          ],
+          "odds": [
+            null,
+            null
+          ],
+          "oddsSource": null,
+          "sourceUrl": "https://livetennisapi.com/",
+          "sourceLabel": "Live Tennis API FREE",
+          "fetchedAt": "2026-12-22T19:28:12.348Z",
+          "autoAnalysis": {
+            "version": "2.1",
+            "generatedAt": "2026-12-22T19:28:15.704Z",
+            "verdict": "NO_BET",
+            "pickIndex": null,
+            "pickName": null,
+            "probability": null,
+            "confidence": null,
+            "marketProbability": null,
+            "odds": null,
+            "edge": null,
+            "reasons": [
+              "Dobles: fuera del modelo automático individual."
+            ],
+            "warnings": [],
+            "evidence": {}
+          }
+        },
+        {
+          "id": "free:58068",
+          "sourceId": 58068,
+          "tour": "ITF",
+          "draw": null,
+          "tournamentId": null,
+          "tournament": "M15 Antalya 13",
+          "tier": null,
+          "location": "Sede no publicada",
+          "hostCountry": null,
+          "surface": "clay",
+          "round": "R16",
+          "startAt": "2026-12-22T14:30:00.000Z",
+          "rawStart": "2026-12-22T14:30:00Z",
+          "timeVerified": true,
+          "localDay": "2026-12-22",
+          "scheduleNote": "Hora anunciada, sujeta a cambios",
+          "status": "unknown",
+          "score": null,
+          "players": [
+            {
+              "id": 49761,
+              "name": "Gschiel/ Sotikovs",
+              "country": null,
+              "ranking": null
+            },
+            {
+              "id": 49762,
+              "name": "Kypriotis/ Mashtakov",
+              "country": null,
+              "ranking": null
+            }
+          ],
+          "odds": [
+            null,
+            null
+          ],
+          "oddsSource": null,
+          "sourceUrl": "https://livetennisapi.com/",
+          "sourceLabel": "Live Tennis API FREE",
+          "fetchedAt": "2026-12-22T19:28:12.348Z",
+          "autoAnalysis": {
+            "version": "2.1",
+            "generatedAt": "2026-12-22T19:28:15.704Z",
+            "verdict": "NO_BET",
+            "pickIndex": null,
+            "pickName": null,
+            "probability": null,
+            "confidence": null,
+            "marketProbability": null,
+            "odds": null,
+            "edge": null,
+            "reasons": [
+              "Dobles: fuera del modelo automático individual."
+            ],
+            "warnings": [],
+            "evidence": {}
+          }
+        },
+        {
+          "id": "free:58081",
+          "sourceId": 58081,
+          "tour": "ITF",
+          "draw": null,
+          "tournamentId": null,
+          "tournament": "W15 Antalya 13",
+          "tier": null,
+          "location": "Sede no publicada",
+          "hostCountry": null,
+          "surface": "clay",
+          "round": "R16",
+          "startAt": "2026-12-22T14:30:00.000Z",
+          "rawStart": "2026-12-22T14:30:00Z",
+          "timeVerified": true,
+          "localDay": "2026-12-22",
+          "scheduleNote": "Hora anunciada, sujeta a cambios",
+          "status": "unknown",
+          "score": null,
+          "players": [
+            {
+              "id": 49351,
+              "name": "Kenzhibayeva/ Snigireva",
+              "country": null,
+              "ranking": null
+            },
+            {
+              "id": 7050,
+              "name": "Soke/ Turkmen",
+              "country": null,
+              "ranking": null
+            }
+          ],
+          "odds": [
+            null,
+            null
+          ],
+          "oddsSource": null,
+          "sourceUrl": "https://livetennisapi.com/",
+          "sourceLabel": "Live Tennis API FREE",
+          "fetchedAt": "2026-12-22T19:28:12.348Z",
+          "autoAnalysis": {
+            "version": "2.1",
+            "generatedAt": "2026-12-22T19:28:15.704Z",
+            "verdict": "NO_BET",
+            "pickIndex": null,
+            "pickName": null,
+            "probability": null,
+            "confidence": null,
+            "marketProbability": null,
+            "odds": null,
+            "edge": null,
+            "reasons": [
+              "Dobles: fuera del modelo automático individual."
+            ],
+            "warnings": [],
+            "evidence": {}
+          }
+        },
+        {
+          "id": "free:58075",
+          "sourceId": 58075,
+          "tour": "ITF",
+          "draw": null,
+          "tournamentId": null,
+          "tournament": "M15 Monastir 45",
+          "tier": null,
+          "location": "Sede no publicada",
+          "hostCountry": null,
+          "surface": "hard",
+          "round": "R16",
+          "startAt": "2026-12-22T15:30:00.000Z",
+          "rawStart": "2026-12-22T15:30:00Z",
+          "timeVerified": true,
+          "localDay": "2026-12-22",
+          "scheduleNote": "Hora anunciada, sujeta a cambios",
+          "status": "unknown",
+          "score": null,
+          "players": [
+            {
+              "id": 49778,
+              "name": "Knani/ Omarkhanov",
+              "country": null,
+              "ranking": null
+            },
+            {
+              "id": 37712,
+              "name": "Djonov/ Paganetti",
+              "country": null,
+              "ranking": null
+            }
+          ],
+          "odds": [
+            null,
+            null
+          ],
+          "oddsSource": null,
+          "sourceUrl": "https://livetennisapi.com/",
+          "sourceLabel": "Live Tennis API FREE",
+          "fetchedAt": "2026-12-22T19:28:12.348Z",
+          "autoAnalysis": {
+            "version": "2.1",
+            "generatedAt": "2026-12-22T19:28:15.704Z",
+            "verdict": "NO_BET",
+            "pickIndex": null,
+            "pickName": null,
+            "probability": null,
+            "confidence": null,
+            "marketProbability": null,
+            "odds": null,
+            "edge": null,
+            "reasons": [
+              "Dobles: fuera del modelo automático individual."
+            ],
+            "warnings": [],
+            "evidence": {}
+          }
+        },
+        {
+          "id": "free:58074",
+          "sourceId": 58074,
+          "tour": "ITF",
+          "draw": null,
+          "tournamentId": null,
+          "tournament": "M15 Monastir 45",
+          "tier": null,
+          "location": "Sede no publicada",
+          "hostCountry": null,
+          "surface": "hard",
+          "round": "R16",
+          "startAt": "2026-12-22T16:00:00.000Z",
+          "rawStart": "2026-12-22T16:00:00Z",
+          "timeVerified": true,
+          "localDay": "2026-12-22",
+          "scheduleNote": "Hora anunciada, sujeta a cambios",
+          "status": "unknown",
+          "score": null,
+          "players": [
+            {
+              "id": 49785,
+              "name": "Collignon/ Ngijol",
+              "country": null,
+              "ranking": null
+            },
+            {
+              "id": 46296,
+              "name": "Elamin/ van Wyk",
+              "country": null,
+              "ranking": null
+            }
+          ],
+          "odds": [
+            null,
+            null
+          ],
+          "oddsSource": null,
+          "sourceUrl": "https://livetennisapi.com/",
+          "sourceLabel": "Live Tennis API FREE",
+          "fetchedAt": "2026-12-22T19:28:12.348Z",
+          "autoAnalysis": {
+            "version": "2.1",
+            "generatedAt": "2026-12-22T19:28:15.704Z",
+            "verdict": "NO_BET",
+            "pickIndex": null,
+            "pickName": null,
+            "probability": null,
+            "confidence": null,
+            "marketProbability": null,
+            "odds": null,
+            "edge": null,
+            "reasons": [
+              "Dobles: fuera del modelo automático individual."
+            ],
+            "warnings": [],
+            "evidence": {}
+          }
+        },
+        {
+          "id": "free:58071",
+          "sourceId": 58071,
+          "tour": "ITF",
+          "draw": null,
+          "tournamentId": null,
+          "tournament": "M15 Monastir 45",
+          "tier": null,
+          "location": "Sede no publicada",
+          "hostCountry": null,
+          "surface": "hard",
+          "round": "R16",
+          "startAt": "2026-12-22T16:30:00.000Z",
+          "rawStart": "2026-12-22T16:30:00Z",
+          "timeVerified": true,
+          "localDay": "2026-12-22",
+          "scheduleNote": "Hora anunciada, sujeta a cambios",
+          "status": "unknown",
+          "score": null,
+          "players": [
+            {
+              "id": 49773,
+              "name": "Alshati/ Chetouane",
+              "country": null,
+              "ranking": null
+            },
+            {
+              "id": 34837,
+              "name": "Dubinin/ Serazhetdinov",
+              "country": null,
+              "ranking": null
+            }
+          ],
+          "odds": [
+            null,
+            null
+          ],
+          "oddsSource": null,
+          "sourceUrl": "https://livetennisapi.com/",
+          "sourceLabel": "Live Tennis API FREE",
+          "fetchedAt": "2026-12-22T19:28:12.351Z",
+          "autoAnalysis": {
+            "version": "2.1",
+            "generatedAt": "2026-12-22T19:28:15.704Z",
+            "verdict": "NO_BET",
+            "pickIndex": null,
+            "pickName": null,
+            "probability": null,
+            "confidence": null,
+            "marketProbability": null,
+            "odds": null,
+            "edge": null,
+            "reasons": [
+              "Dobles: fuera del modelo automático individual."
+            ],
+            "warnings": [],
+            "evidence": {}
+          }
+        },
+        {
+          "id": "free:234621",
+          "sourceId": 234621,
+          "tour": "ITF",
+          "draw": "singles",
+          "tournamentId": "15620",
+          "tournament": "W35 Pune",
+          "tier": "ITF W35",
+          "location": "Sede no publicada",
+          "hostCountry": null,
+          "surface": "hard",
+          "round": null,
+          "startAt": "2026-12-22T19:00:00.000Z",
+          "rawStart": "2026-12-22T19:00:00Z",
+          "timeVerified": true,
+          "localDay": "2026-12-22",
+          "scheduleNote": "Hora programada, sujeta a cambios",
+          "status": "scheduled",
+          "score": null,
+          "players": [
+            {
+              "id": 2939,
+              "name": "Ekaterina Yashina",
+              "country": "RUS",
+              "ranking": 522
+            },
+            {
+              "id": 10677,
+              "name": "T. Mu-Jie",
+              "country": "TAI",
+              "ranking": 1337
+            }
+          ],
+          "odds": [
+            null,
+            null
+          ],
+          "oddsSource": null,
+          "sourceUrl": "https://livetennisapi.com/",
+          "sourceLabel": "Live Tennis API FREE",
+          "fetchedAt": "2026-12-22T19:28:12.075Z",
+          "autoAnalysis": {
+            "version": "2.1",
+            "generatedAt": "2026-12-22T19:28:14.495Z",
+            "verdict": "NO_BET",
+            "pickIndex": 0,
+            "pickName": "Ekaterina Yashina",
+            "probability": 78.1,
+            "confidence": "RIESGO",
+            "marketProbability": null,
+            "odds": null,
+            "edge": null,
+            "reasons": [
+              "Probabilidad del modelo inferior a 86%."
+            ],
+            "warnings": [
+              "Elo actual no disponible para ambos jugadores."
+            ],
+            "evidence": {
+              "ranking": {
+                "pickRank": 522,
+                "opponentRank": 1337
+              },
+              "surface": "hard",
+              "localia": "País sede no publicado; localía sin confirmar.",
+              "fatiga": "No se detecta otro partido anterior en las últimas 36 h dentro del calendario disponible."
+            }
+          }
+        },
+        {
+          "id": "free:234627",
+          "sourceId": 234627,
+          "tour": "ITF",
+          "draw": "singles",
+          "tournamentId": "15620",
+          "tournament": "W35 Pune",
+          "tier": "ITF W35",
+          "location": "Sede no publicada",
+          "hostCountry": null,
+          "surface": "hard",
+          "round": null,
+          "startAt": "2026-12-22T19:00:00.000Z",
+          "rawStart": "2026-12-22T19:00:00Z",
+          "timeVerified": true,
+          "localDay": "2026-12-22",
+          "scheduleNote": "Hora programada, sujeta a cambios",
+          "status": "scheduled",
+          "score": null,
+          "players": [
+            {
+              "id": 1058,
+              "name": "Ikumi Yamazaki",
+              "country": "JPN",
+              "ranking": 659
+            },
+            {
+              "id": 17786,
+              "name": "Jennifer Luikham",
+              "country": "IND",
+              "ranking": 1237
+            }
+          ],
+          "odds": [
+            null,
+            null
+          ],
+          "oddsSource": null,
+          "sourceUrl": "https://livetennisapi.com/",
+          "sourceLabel": "Live Tennis API FREE",
+          "fetchedAt": "2026-12-22T19:28:12.075Z",
+          "autoAnalysis": {
+            "version": "2.1",
+            "generatedAt": "2026-12-22T19:28:15.001Z",
+            "verdict": "NO_BET",
+            "pickIndex": 0,
+            "pickName": "Ikumi Yamazaki",
+            "probability": 70.1,
+            "confidence": "EVITAR",
+            "marketProbability": null,
+            "odds": null,
+            "edge": null,
+            "reasons": [
+              "Probabilidad del modelo inferior a 86%."
+            ],
+            "warnings": [
+              "Elo actual no disponible para ambos jugadores."
+            ],
+            "evidence": {
+              "ranking": {
+                "pickRank": 659,
+                "opponentRank": 1237
+              },
+              "surface": "hard",
+              "localia": "País sede no publicado; localía sin confirmar.",
+              "fatiga": "No se detecta otro partido anterior en las últimas 36 h dentro del calendario disponible."
+            }
+          }
+        },
+        {
+          "id": "free:234624",
+          "sourceId": 234624,
+          "tour": "ITF",
+          "draw": "singles",
+          "tournamentId": "15620",
+          "tournament": "W35 Pune",
+          "tier": "ITF W35",
+          "location": "Sede no publicada",
+          "hostCountry": null,
+          "surface": "hard",
+          "round": null,
+          "startAt": "2026-12-22T19:00:00.000Z",
+          "rawStart": "2026-12-22T19:00:00Z",
+          "timeVerified": true,
+          "localDay": "2026-12-22",
+          "scheduleNote": "Hora programada, sujeta a cambios",
+          "status": "scheduled",
+          "score": null,
+          "players": [
+            {
+              "id": 5815,
+              "name": "Zuzanna Kolonus",
+              "country": "POL",
+              "ranking": null
+            },
+            {
+              "id": 10888,
+              "name": "Alyssa Reguer",
+              "country": "FRA",
+              "ranking": 700
+            }
+          ],
+          "odds": [
+            null,
+            null
+          ],
+          "oddsSource": null,
+          "sourceUrl": "https://livetennisapi.com/",
+          "sourceLabel": "Live Tennis API FREE",
+          "fetchedAt": "2026-12-22T19:28:12.075Z",
+          "autoAnalysis": {
+            "version": "2.1",
+            "generatedAt": "2026-12-22T19:28:15.106Z",
+            "verdict": "NO_BET",
+            "pickIndex": null,
+            "pickName": null,
+            "probability": null,
+            "confidence": null,
+            "marketProbability": null,
+            "odds": null,
+            "edge": null,
+            "reasons": [
+              "Fuera del cupo diario de análisis profundo."
+            ],
+            "warnings": [],
+            "evidence": {}
+          }
+        },
+        {
+          "id": "free:234622",
+          "sourceId": 234622,
+          "tour": "ITF",
+          "draw": "singles",
+          "tournamentId": "15620",
+          "tournament": "W35 Pune",
+          "tier": "ITF W35",
+          "location": "Sede no publicada",
+          "hostCountry": null,
+          "surface": "hard",
+          "round": null,
+          "startAt": "2026-12-22T19:00:00.000Z",
+          "rawStart": "2026-12-22T19:00:00Z",
+          "timeVerified": true,
+          "localDay": "2026-12-22",
+          "scheduleNote": "Hora programada, sujeta a cambios",
+          "status": "scheduled",
+          "score": null,
+          "players": [
+            {
+              "id": 2804,
+              "name": "Elina Nepliy",
+              "country": "RUS",
+              "ranking": 433
+            },
+            {
+              "id": 28208,
+              "name": "Parthsarthi Arun Mundhe",
+              "country": "IND",
+              "ranking": 1366
+            }
+          ],
+          "odds": [
+            null,
+            null
+          ],
+          "oddsSource": null,
+          "sourceUrl": "https://livetennisapi.com/",
+          "sourceLabel": "Live Tennis API FREE",
+          "fetchedAt": "2026-12-22T19:28:12.075Z",
+          "autoAnalysis": {
+            "version": "2.1",
+            "generatedAt": "2026-12-22T19:28:15.106Z",
+            "verdict": "WATCH",
+            "pickIndex": 0,
+            "pickName": "Elina Nepliy",
+            "probability": 82.5,
+            "confidence": "MODERADA",
+            "marketProbability": null,
+            "odds": null,
+            "edge": null,
+            "reasons": [
+              "Probabilidad del modelo inferior a 86%."
+            ],
+            "warnings": [
+              "Elo actual no disponible para ambos jugadores.",
+              "Preselección: falta confirmación adicional antes de apostar."
+            ],
+            "evidence": {
+              "ranking": {
+                "pickRank": 433,
+                "opponentRank": 1366
+              },
+              "surface": "hard",
+              "localia": "País sede no publicado; localía sin confirmar.",
+              "fatiga": "No se detecta otro partido anterior en las últimas 36 h dentro del calendario disponible."
+            }
+          }
+        },
+        {
+          "id": "free:234620",
+          "sourceId": 234620,
+          "tour": "ITF",
+          "draw": "singles",
+          "tournamentId": "15620",
+          "tournament": "W35 Pune",
+          "tier": "ITF W35",
+          "location": "Sede no publicada",
+          "hostCountry": null,
+          "surface": "hard",
+          "round": null,
+          "startAt": "2026-12-22T19:00:00.000Z",
+          "rawStart": "2026-12-22T19:00:00Z",
+          "timeVerified": true,
+          "localDay": "2026-12-22",
+          "scheduleNote": "Hora programada, sujeta a cambios",
+          "status": "scheduled",
+          "score": null,
+          "players": [
+            {
+              "id": 1061,
+              "name": "Hiroko Kuwata",
+              "country": "JPN",
+              "ranking": 1314
+            },
+            {
+              "id": 2727,
+              "name": "Vaidehi Chaudhari",
+              "country": "IND",
+              "ranking": 397
+            }
+          ],
+          "odds": [
+            null,
+            null
+          ],
+          "oddsSource": null,
+          "sourceUrl": "https://livetennisapi.com/",
+          "sourceLabel": "Live Tennis API FREE",
+          "fetchedAt": "2026-12-22T19:28:12.075Z",
+          "autoAnalysis": {
+            "version": "2.1",
+            "generatedAt": "2026-12-22T19:28:15.210Z",
+            "verdict": "WATCH",
+            "pickIndex": 1,
+            "pickName": "Vaidehi Chaudhari",
+            "probability": 83.4,
+            "confidence": "MODERADA",
+            "marketProbability": null,
+            "odds": null,
+            "edge": null,
+            "reasons": [
+              "Probabilidad del modelo inferior a 86%."
+            ],
+            "warnings": [
+              "Elo actual no disponible para ambos jugadores.",
+              "Preselección: falta confirmación adicional antes de apostar."
+            ],
+            "evidence": {
+              "ranking": {
+                "pickRank": 397,
+                "opponentRank": 1314
+              },
+              "surface": "hard",
+              "localia": "País sede no publicado; localía sin confirmar.",
+              "fatiga": "No se detecta otro partido anterior en las últimas 36 h dentro del calendario disponible."
+            }
+          }
+        },
+        {
+          "id": "free:234623",
+          "sourceId": 234623,
+          "tour": "ITF",
+          "draw": "singles",
+          "tournamentId": "15620",
+          "tournament": "W35 Pune",
+          "tier": "ITF W35",
+          "location": "Sede no publicada",
+          "hostCountry": null,
+          "surface": "hard",
+          "round": null,
+          "startAt": "2026-12-22T19:00:00.000Z",
+          "rawStart": "2026-12-22T19:00:00Z",
+          "timeVerified": true,
+          "localDay": "2026-12-22",
+          "scheduleNote": "Hora programada, sujeta a cambios",
+          "status": "scheduled",
+          "score": null,
+          "players": [
+            {
+              "id": 2941,
+              "name": "Michika Ozeki",
+              "country": "JPN",
+              "ranking": 593
+            },
+            {
+              "id": 13296,
+              "name": "Shrivalli Rashmikaa Bhamidipaty",
+              "country": "IND",
+              "ranking": 816
+            }
+          ],
+          "odds": [
+            null,
+            null
+          ],
+          "oddsSource": null,
+          "sourceUrl": "https://livetennisapi.com/",
+          "sourceLabel": "Live Tennis API FREE",
+          "fetchedAt": "2026-12-22T19:28:12.075Z",
+          "autoAnalysis": {
+            "version": "2.1",
+            "generatedAt": "2026-12-22T19:28:15.311Z",
+            "verdict": "NO_BET",
+            "pickIndex": 0,
+            "pickName": "Michika Ozeki",
+            "probability": 60.6,
+            "confidence": "EVITAR",
+            "marketProbability": null,
+            "odds": null,
+            "edge": null,
+            "reasons": [
+              "Probabilidad del modelo inferior a 86%."
+            ],
+            "warnings": [
+              "Elo actual no disponible para ambos jugadores."
+            ],
+            "evidence": {
+              "ranking": {
+                "pickRank": 593,
+                "opponentRank": 816
+              },
+              "surface": "hard",
+              "localia": "País sede no publicado; localía sin confirmar.",
+              "fatiga": "No se detecta otro partido anterior en las últimas 36 h dentro del calendario disponible."
+            }
+          }
+        },
+        {
+          "id": "free:234625",
+          "sourceId": 234625,
+          "tour": "ITF",
+          "draw": "singles",
+          "tournamentId": "15620",
+          "tournament": "W35 Pune",
+          "tier": "ITF W35",
+          "location": "Sede no publicada",
+          "hostCountry": null,
+          "surface": "hard",
+          "round": null,
+          "startAt": "2026-12-22T19:00:00.000Z",
+          "rawStart": "2026-12-22T19:00:00Z",
+          "timeVerified": true,
+          "localDay": "2026-12-22",
+          "scheduleNote": "Hora programada, sujeta a cambios",
+          "status": "scheduled",
+          "score": null,
+          "players": [
+            {
+              "id": 2976,
+              "name": "Sevil Yuldasheva",
+              "country": "UZB",
+              "ranking": 935
+            },
+            {
+              "id": 5002,
+              "name": "Franziska Sziedat",
+              "country": "GER",
+              "ranking": 498
+            }
+          ],
+          "odds": [
+            null,
+            null
+          ],
+          "oddsSource": null,
+          "sourceUrl": "https://livetennisapi.com/",
+          "sourceLabel": "Live Tennis API FREE",
+          "fetchedAt": "2026-12-22T19:28:12.076Z",
+          "autoAnalysis": {
+            "version": "2.1",
+            "generatedAt": "2026-12-22T19:28:15.416Z",
+            "verdict": "NO_BET",
+            "pickIndex": 1,
+            "pickName": "Franziska Sziedat",
+            "probability": 70.1,
+            "confidence": "EVITAR",
+            "marketProbability": null,
+            "odds": null,
+            "edge": null,
+            "reasons": [
+              "Probabilidad del modelo inferior a 86%."
+            ],
+            "warnings": [
+              "Elo actual no disponible para ambos jugadores."
+            ],
+            "evidence": {
+              "ranking": {
+                "pickRank": 498,
+                "opponentRank": 935
+              },
+              "surface": "hard",
+              "localia": "País sede no publicado; localía sin confirmar.",
+              "fatiga": "No se detecta otro partido anterior en las últimas 36 h dentro del calendario disponible."
+            }
+          }
+        },
+        {
+          "id": "free:234626",
+          "sourceId": 234626,
+          "tour": "ITF",
+          "draw": "singles",
+          "tournamentId": "15620",
+          "tournament": "W35 Pune",
+          "tier": "ITF W35",
+          "location": "Sede no publicada",
+          "hostCountry": null,
+          "surface": "hard",
+          "round": null,
+          "startAt": "2026-12-22T19:00:00.000Z",
+          "rawStart": "2026-12-22T19:00:00Z",
+          "timeVerified": true,
+          "localDay": "2026-12-22",
+          "scheduleNote": "Hora programada, sujeta a cambios",
+          "status": "scheduled",
+          "score": null,
+          "players": [
+            {
+              "id": 691,
+              "name": "Sahaja Yamalapalli",
+              "country": "IND",
+              "ranking": 425
+            },
+            {
+              "id": 11817,
+              "name": "Yashaswini Panwar",
+              "country": "IND",
+              "ranking": 1263
+            }
+          ],
+          "odds": [
+            null,
+            null
+          ],
+          "oddsSource": null,
+          "sourceUrl": "https://livetennisapi.com/",
+          "sourceLabel": "Live Tennis API FREE",
+          "fetchedAt": "2026-12-22T19:28:12.076Z",
+          "autoAnalysis": {
+            "version": "2.1",
+            "generatedAt": "2026-12-22T19:28:15.581Z",
+            "verdict": "WATCH",
+            "pickIndex": 0,
+            "pickName": "Sahaja Yamalapalli",
+            "probability": 81.3,
+            "confidence": "MODERADA",
+            "marketProbability": null,
+            "odds": null,
+            "edge": null,
+            "reasons": [
+              "Probabilidad del modelo inferior a 86%."
+            ],
+            "warnings": [
+              "Elo actual no disponible para ambos jugadores.",
+              "Preselección: falta confirmación adicional antes de apostar."
+            ],
+            "evidence": {
+              "ranking": {
+                "pickRank": 425,
+                "opponentRank": 1263
+              },
+              "surface": "hard",
+              "localia": "País sede no publicado; localía sin confirmar.",
+              "fatiga": "No se detecta otro partido anterior en las últimas 36 h dentro del calendario disponible."
+            }
+          }
+        },
+        {
+          "id": "free:58099",
+          "sourceId": 58099,
+          "tour": "ITF",
+          "draw": null,
+          "tournamentId": null,
+          "tournament": "W35 Pune",
+          "tier": null,
+          "location": "Sede no publicada",
+          "hostCountry": null,
+          "surface": "hard",
+          "round": null,
+          "startAt": "2026-12-22T19:00:00.000Z",
+          "rawStart": "2026-12-22T19:00:00Z",
+          "timeVerified": true,
+          "localDay": "2026-12-22",
+          "scheduleNote": "Hora anunciada, sujeta a cambios",
+          "status": "unknown",
+          "score": null,
+          "players": [
+            {
+              "id": 2727,
+              "name": "V. Chaudhari",
+              "country": null,
+              "ranking": null
+            },
+            {
+              "id": 1061,
+              "name": "H. Kuwata",
+              "country": null,
+              "ranking": null
+            }
+          ],
+          "odds": [
+            null,
+            null
+          ],
+          "oddsSource": null,
+          "sourceUrl": "https://livetennisapi.com/",
+          "sourceLabel": "Live Tennis API FREE",
+          "fetchedAt": "2026-12-22T19:28:12.349Z",
+          "autoAnalysis": {
+            "version": "2.1",
+            "generatedAt": "2026-12-22T19:28:15.704Z",
+            "verdict": "NO_BET",
+            "pickIndex": null,
+            "pickName": null,
+            "probability": null,
+            "confidence": null,
+            "marketProbability": null,
+            "odds": null,
+            "edge": null,
+            "reasons": [
+              "Fuera del cupo diario de análisis profundo."
+            ],
+            "warnings": [],
+            "evidence": {}
+          }
+        },
+        {
+          "id": "free:58100",
+          "sourceId": 58100,
+          "tour": "ITF",
+          "draw": null,
+          "tournamentId": null,
+          "tournament": "W35 Pune",
+          "tier": null,
+          "location": "Sede no publicada",
+          "hostCountry": null,
+          "surface": "hard",
+          "round": null,
+          "startAt": "2026-12-22T19:00:00.000Z",
+          "rawStart": "2026-12-22T19:00:00Z",
+          "timeVerified": true,
+          "localDay": "2026-12-22",
+          "scheduleNote": "Hora anunciada, sujeta a cambios",
+          "status": "unknown",
+          "score": null,
+          "players": [
+            {
+              "id": 10677,
+              "name": "T. Mu-Jie",
+              "country": null,
+              "ranking": null
+            },
+            {
+              "id": 2939,
+              "name": "E. Yashina",
+              "country": null,
+              "ranking": null
+            }
+          ],
+          "odds": [
+            null,
+            null
+          ],
+          "oddsSource": null,
+          "sourceUrl": "https://livetennisapi.com/",
+          "sourceLabel": "Live Tennis API FREE",
+          "fetchedAt": "2026-12-22T19:28:12.350Z",
+          "autoAnalysis": {
+            "version": "2.1",
+            "generatedAt": "2026-12-22T19:28:15.704Z",
+            "verdict": "NO_BET",
+            "pickIndex": null,
+            "pickName": null,
+            "probability": null,
+            "confidence": null,
+            "marketProbability": null,
+            "odds": null,
+            "edge": null,
+            "reasons": [
+              "Fuera del cupo diario de análisis profundo."
+            ],
+            "warnings": [],
+            "evidence": {}
+          }
+        },
+        {
+          "id": "free:58101",
+          "sourceId": 58101,
+          "tour": "ITF",
+          "draw": null,
+          "tournamentId": null,
+          "tournament": "W35 Pune",
+          "tier": null,
+          "location": "Sede no publicada",
+          "hostCountry": null,
+          "surface": "hard",
+          "round": null,
+          "startAt": "2026-12-22T19:00:00.000Z",
+          "rawStart": "2026-12-22T19:00:00Z",
+          "timeVerified": true,
+          "localDay": "2026-12-22",
+          "scheduleNote": "Hora anunciada, sujeta a cambios",
+          "status": "unknown",
+          "score": null,
+          "players": [
+            {
+              "id": 28208,
+              "name": "P. A. Mundhe",
+              "country": null,
+              "ranking": null
+            },
+            {
+              "id": 2804,
+              "name": "E. Nepliy",
+              "country": null,
+              "ranking": null
+            }
+          ],
+          "odds": [
+            null,
+            null
+          ],
+          "oddsSource": null,
+          "sourceUrl": "https://livetennisapi.com/",
+          "sourceLabel": "Live Tennis API FREE",
+          "fetchedAt": "2026-12-22T19:28:12.350Z",
+          "autoAnalysis": {
+            "version": "2.1",
+            "generatedAt": "2026-12-22T19:28:15.704Z",
+            "verdict": "NO_BET",
+            "pickIndex": null,
+            "pickName": null,
+            "probability": null,
+            "confidence": null,
+            "marketProbability": null,
+            "odds": null,
+            "edge": null,
+            "reasons": [
+              "Fuera del cupo diario de análisis profundo."
+            ],
+            "warnings": [],
+            "evidence": {}
+          }
+        },
+        {
+          "id": "free:58102",
+          "sourceId": 58102,
+          "tour": "ITF",
+          "draw": null,
+          "tournamentId": null,
+          "tournament": "W35 Pune",
+          "tier": null,
+          "location": "Sede no publicada",
+          "hostCountry": null,
+          "surface": "hard",
+          "round": null,
+          "startAt": "2026-12-22T19:00:00.000Z",
+          "rawStart": "2026-12-22T19:00:00Z",
+          "timeVerified": true,
+          "localDay": "2026-12-22",
+          "scheduleNote": "Hora anunciada, sujeta a cambios",
+          "status": "unknown",
+          "score": null,
+          "players": [
+            {
+              "id": 2941,
+              "name": "M. Ozeki",
+              "country": null,
+              "ranking": null
+            },
+            {
+              "id": 13296,
+              "name": "S. R. Bhamidipaty",
+              "country": null,
+              "ranking": null
+            }
+          ],
+          "odds": [
+            null,
+            null
+          ],
+          "oddsSource": null,
+          "sourceUrl": "https://livetennisapi.com/",
+          "sourceLabel": "Live Tennis API FREE",
+          "fetchedAt": "2026-12-22T19:28:12.350Z",
+          "autoAnalysis": {
+            "version": "2.1",
+            "generatedAt": "2026-12-22T19:28:15.704Z",
+            "verdict": "NO_BET",
+            "pickIndex": null,
+            "pickName": null,
+            "probability": null,
+            "confidence": null,
+            "marketProbability": null,
+            "odds": null,
+            "edge": null,
+            "reasons": [
+              "Fuera del cupo diario de análisis profundo."
+            ],
+            "warnings": [],
+            "evidence": {}
+          }
+        },
+        {
+          "id": "free:58103",
+          "sourceId": 58103,
+          "tour": "ITF",
+          "draw": null,
+          "tournamentId": null,
+          "tournament": "W35 Pune",
+          "tier": null,
+          "location": "Sede no publicada",
+          "hostCountry": null,
+          "surface": "hard",
+          "round": null,
+          "startAt": "2026-12-22T19:00:00.000Z",
+          "rawStart": "2026-12-22T19:00:00Z",
+          "timeVerified": true,
+          "localDay": "2026-12-22",
+          "scheduleNote": "Hora anunciada, sujeta a cambios",
+          "status": "unknown",
+          "score": null,
+          "players": [
+            {
+              "id": 10888,
+              "name": "A. Reguer",
+              "country": null,
+              "ranking": null
+            },
+            {
+              "id": 5815,
+              "name": "Z. Bednarz",
+              "country": null,
+              "ranking": null
+            }
+          ],
+          "odds": [
+            null,
+            null
+          ],
+          "oddsSource": null,
+          "sourceUrl": "https://livetennisapi.com/",
+          "sourceLabel": "Live Tennis API FREE",
+          "fetchedAt": "2026-12-22T19:28:12.350Z",
+          "autoAnalysis": {
+            "version": "2.1",
+            "generatedAt": "2026-12-22T19:28:15.704Z",
+            "verdict": "NO_BET",
+            "pickIndex": null,
+            "pickName": null,
+            "probability": null,
+            "confidence": null,
+            "marketProbability": null,
+            "odds": null,
+            "edge": null,
+            "reasons": [
+              "Fuera del cupo diario de análisis profundo."
+            ],
+            "warnings": [],
+            "evidence": {}
+          }
+        },
+        {
+          "id": "free:58104",
+          "sourceId": 58104,
+          "tour": "ITF",
+          "draw": null,
+          "tournamentId": null,
+          "tournament": "W35 Pune",
+          "tier": null,
+          "location": "Sede no publicada",
+          "hostCountry": null,
+          "surface": "hard",
+          "round": null,
+          "startAt": "2026-12-22T19:00:00.000Z",
+          "rawStart": "2026-12-22T19:00:00Z",
+          "timeVerified": true,
+          "localDay": "2026-12-22",
+          "scheduleNote": "Hora anunciada, sujeta a cambios",
+          "status": "unknown",
+          "score": null,
+          "players": [
+            {
+              "id": 5002,
+              "name": "F. Sziedat",
+              "country": null,
+              "ranking": null
+            },
+            {
+              "id": 2976,
+              "name": "S. Yuldasheva",
+              "country": null,
+              "ranking": null
+            }
+          ],
+          "odds": [
+            null,
+            null
+          ],
+          "oddsSource": null,
+          "sourceUrl": "https://livetennisapi.com/",
+          "sourceLabel": "Live Tennis API FREE",
+          "fetchedAt": "2026-12-22T19:28:12.350Z",
+          "autoAnalysis": {
+            "version": "2.1",
+            "generatedAt": "2026-12-22T19:28:15.704Z",
+            "verdict": "NO_BET",
+            "pickIndex": null,
+            "pickName": null,
+            "probability": null,
+            "confidence": null,
+            "marketProbability": null,
+            "odds": null,
+            "edge": null,
+            "reasons": [
+              "Fuera del cupo diario de análisis profundo."
+            ],
+            "warnings": [],
+            "evidence": {}
+          }
+        },
+        {
+          "id": "free:58105",
+          "sourceId": 58105,
+          "tour": "ITF",
+          "draw": null,
+          "tournamentId": null,
+          "tournament": "W35 Pune",
+          "tier": null,
+          "location": "Sede no publicada",
+          "hostCountry": null,
+          "surface": "hard",
+          "round": null,
+          "startAt": "2026-12-22T19:00:00.000Z",
+          "rawStart": "2026-12-22T19:00:00Z",
+          "timeVerified": true,
+          "localDay": "2026-12-22",
+          "scheduleNote": "Hora anunciada, sujeta a cambios",
+          "status": "unknown",
+          "score": null,
+          "players": [
+            {
+              "id": 691,
+              "name": "S. Yamalapalli",
+              "country": null,
+              "ranking": null
+            },
+            {
+              "id": 11817,
+              "name": "Y. Panwar",
+              "country": null,
+              "ranking": null
+            }
+          ],
+          "odds": [
+            null,
+            null
+          ],
+          "oddsSource": null,
+          "sourceUrl": "https://livetennisapi.com/",
+          "sourceLabel": "Live Tennis API FREE",
+          "fetchedAt": "2026-12-22T19:28:12.350Z",
+          "autoAnalysis": {
+            "version": "2.1",
+            "generatedAt": "2026-12-22T19:28:15.704Z",
+            "verdict": "NO_BET",
+            "pickIndex": null,
+            "pickName": null,
+            "probability": null,
+            "confidence": null,
+            "marketProbability": null,
+            "odds": null,
+            "edge": null,
+            "reasons": [
+              "Fuera del cupo diario de análisis profundo."
+            ],
+            "warnings": [],
+            "evidence": {}
+          }
+        },
+        {
+          "id": "free:58106",
+          "sourceId": 58106,
+          "tour": "ITF",
+          "draw": null,
+          "tournamentId": null,
+          "tournament": "W35 Pune",
+          "tier": null,
+          "location": "Sede no publicada",
+          "hostCountry": null,
+          "surface": "hard",
+          "round": null,
+          "startAt": "2026-12-22T19:00:00.000Z",
+          "rawStart": "2026-12-22T19:00:00Z",
+          "timeVerified": true,
+          "localDay": "2026-12-22",
+          "scheduleNote": "Hora anunciada, sujeta a cambios",
+          "status": "unknown",
+          "score": null,
+          "players": [
+            {
+              "id": 1058,
+              "name": "I. Yamazaki",
+              "country": null,
+              "ranking": null
+            },
+            {
+              "id": 17786,
+              "name": "J. Luikham",
+              "country": null,
+              "ranking": null
+            }
+          ],
+          "odds": [
+            null,
+            null
+          ],
+          "oddsSource": null,
+          "sourceUrl": "https://livetennisapi.com/",
+          "sourceLabel": "Live Tennis API FREE",
+          "fetchedAt": "2026-12-22T19:28:12.350Z",
+          "autoAnalysis": {
+            "version": "2.1",
+            "generatedAt": "2026-12-22T19:28:15.704Z",
+            "verdict": "NO_BET",
+            "pickIndex": null,
+            "pickName": null,
+            "probability": null,
+            "confidence": null,
+            "marketProbability": null,
+            "odds": null,
+            "edge": null,
+            "reasons": [
+              "Fuera del cupo diario de análisis profundo."
+            ],
+            "warnings": [],
+            "evidence": {}
+          }
+        }
+      ],
+      "complete": true,
+      "errors": [],
+      "updatedAt": "2026-12-22T19:28:12.771Z",
+      "analysisUpdatedAt": "2026-12-22T19:28:15.716Z"
+    },
+    "2026-12-23": {
       "matches": [],
       "complete": true,
       "errors": [],
-      "updatedAt": "2026-12-21T21:10:09.514Z",
-      "analysisUpdatedAt": "2026-12-21T21:10:09.515Z"
+      "updatedAt": "2026-12-22T19:28:12.771Z",
+      "analysisUpdatedAt": "2026-12-22T19:28:15.716Z"
     }
   }
 }
